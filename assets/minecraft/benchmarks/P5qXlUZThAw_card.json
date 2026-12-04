@@ -1,0 +1,26 @@
+{
+  "video_id": "P5qXlUZThAw",
+  "title": "Meccha Chameleon Trolls & Noobs 🎨 #batman4014 #minecraft #minecraftanimation #mecchachameleon",
+  "channel": "Batman4014",
+  "style_category": "Style M3 (Cyberpunk / Fast Action Troll)",
+  "duration_seconds": 38,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "has_transcript": false,
+  "retention_mechanisms": {
+    "hook_0_3s": "Invisible character sudden reveal trapping unsuspecting noob player",
+    "pacing": "1.6s rapid sequence editing",
+    "subtitles": "Neon cyan/green kinetic punch-ins",
+    "audio": "High-bpm electronic synth beats + TNT explosions"
+  },
+  "character_rigs": [
+    "Batman4014 Cyber",
+    "Noob Steve"
+  ],
+  "environment": "High-tech obsidian obstacle arena with lava pits",
+  "key_sfx_cues": [
+    "assets/minecraft/sfx/creeper_fuse.ogg",
+    "assets/minecraft/sfx/tnt_explode.ogg",
+    "assets/minecraft/sfx/anvil_use.ogg"
+  ]
+}

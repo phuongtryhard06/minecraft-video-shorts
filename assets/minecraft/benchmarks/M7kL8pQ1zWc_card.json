@@ -1,0 +1,24 @@
+{
+  "video_id": "M7kL8pQ1zWc",
+  "title": "Parkour Civilization: Level 100 Jump",
+  "channel": "Evbo Shorts",
+  "style_category": "Style M1 (Epic Narrative / 3D Cinematic)",
+  "duration_seconds": 52,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "has_transcript": false,
+  "retention_mechanisms": {
+    "hook_0_3s": "Solemn philosophical question over desolate gravel expanse",
+    "pacing": "2.4s deliberate pacing, deep baritone narration",
+    "subtitles": "Clean centered cinematic subtitles",
+    "audio": "Desolate ambient wind + resonant footstep echoes"
+  },
+  "character_rigs": [
+    "Steve Survivalist"
+  ],
+  "environment": "Infinite vertical parkour layered stone monoliths",
+  "key_sfx_cues": [
+    "assets/minecraft/sfx/footstep_stone.ogg",
+    "assets/minecraft/sfx/wooden_door_open.ogg"
+  ]
+}

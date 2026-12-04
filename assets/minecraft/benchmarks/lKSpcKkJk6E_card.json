@@ -1,0 +1,24 @@
+{
+  "video_id": "lKSpcKkJk6E",
+  "title": "Aphmau's Impossible 100-Block Parkour Challenge! #shorts",
+  "channel": "Aphmau Official",
+  "style_category": "Style M2 (Expressive Character Comedy)",
+  "duration_seconds": 35,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "has_transcript": false,
+  "retention_mechanisms": {
+    "hook_0_3s": "First-person leap over lava with close-up reaction face",
+    "pacing": "1.4s cuts, whip-pan transitions on landings",
+    "subtitles": "High-contrast bouncing kinetic captions",
+    "audio": "Aphmau vocal screaming + upbeat comedic pizzicato"
+  },
+  "character_rigs": [
+    "Aphmau 3D Rig"
+  ],
+  "environment": "Floating rainbow parkour towers over sky void",
+  "key_sfx_cues": [
+    "assets/minecraft/sfx/footstep_grass.ogg",
+    "assets/minecraft/sfx/level_up.ogg"
+  ]
+}

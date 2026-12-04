@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Minecraft Video Director"
+  short_description: "Direct 3D Minecraft animated clips, storyboards, and production prompts across Classic Voxel, Expressive Comedy, and Cyberpunk Action styles"
+  default_prompt: "Use $directing-minecraft-videos to help me get started with clear outputs, style selection (Style M1 Classic Voxel, Style M2 Expressive Comedy, Style M3 Cyberpunk Action), workflow and prompt generation; reuse my requirements and explain any missing items and concrete next steps."

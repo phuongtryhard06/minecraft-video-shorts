@@ -1,0 +1,36 @@
+{
+  "id": "nether_fortress",
+  "name": "Nether Crimson Fortress & Lava Bridges",
+  "dimension": "the_nether",
+  "lighting": {
+    "sky_color": "#330808",
+    "fog_color": "#681515",
+    "ambient_light": 0.25,
+    "lava_glow_intensity": 1.8,
+    "shadow_softness": 0.6
+  },
+  "atmosphere": {
+    "weather": "ash_particles",
+    "cloud_height": null,
+    "fog_start": 8,
+    "fog_end": 48
+  },
+  "palette_blocks": [
+    "nether_bricks.png",
+    "netherrack.png",
+    "lava_still.png",
+    "glowstone.png",
+    "soul_sand.png"
+  ],
+  "audio_stems": {
+    "ambient_bgm": "assets/minecraft/bgm/cyberpunk_drive.mp3",
+    "tension_cue": "assets/minecraft/sfx/creeper_fuse.ogg",
+    "explosion_cue": "assets/minecraft/sfx/tnt_explode.ogg",
+    "footsteps": "assets/minecraft/sfx/footstep_stone.ogg"
+  },
+  "recommended_camera": {
+    "fov": 75,
+    "tilt_degrees": 8,
+    "cinematic_dof": false
+  }
+}

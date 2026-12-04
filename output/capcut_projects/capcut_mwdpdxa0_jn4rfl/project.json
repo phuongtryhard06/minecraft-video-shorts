@@ -1,0 +1,57 @@
+{
+  "id": "capcut_mwdpdxa0_jn4rfl",
+  "name": "Minecraft Short",
+  "updated_at": "2026-11-13T17:50:36.599Z",
+  "scenes": [
+    {
+      "id": "builtin_scene_2",
+      "title": "Tension · Creeper áp sát",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    },
+    {
+      "id": "builtin_scene_3",
+      "title": "Pause · Chốt tình huống",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    },
+    {
+      "id": "builtin_scene_4",
+      "title": "Climax · TNT bùng nổ",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    },
+    {
+      "id": "builtin_scene_5",
+      "title": "CTA · Kêu gọi hành động",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    },
+    {
+      "id": "builtin_scene_1",
+      "title": "Hook · Phát hiện Creeper",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    }
+  ]
+}

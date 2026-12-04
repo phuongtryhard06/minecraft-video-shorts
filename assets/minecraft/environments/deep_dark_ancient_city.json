@@ -1,0 +1,36 @@
+{
+  "id": "deep_dark_ancient_city",
+  "name": "Deep Dark Ancient Voxel City",
+  "dimension": "overworld_underground",
+  "lighting": {
+    "sky_color": "#02070D",
+    "fog_color": "#05131E",
+    "ambient_light": 0.08,
+    "sculk_bioluminescence": "#00FFCC",
+    "shadow_softness": 0.8
+  },
+  "atmosphere": {
+    "weather": "sculk_spores",
+    "cloud_height": null,
+    "fog_start": 4,
+    "fog_end": 36
+  },
+  "palette_blocks": [
+    "sculk.png",
+    "sculk_sensor_top.png",
+    "deepslate.png",
+    "crying_obsidian.png",
+    "obsidian.png"
+  ],
+  "audio_stems": {
+    "ambient_bgm": "assets/minecraft/bgm/cyberpunk_drive.mp3",
+    "chest_cue": "assets/minecraft/sfx/chest_open.ogg",
+    "skeleton_cue": "assets/minecraft/sfx/skeleton_shoot.ogg",
+    "footsteps": "assets/minecraft/sfx/footstep_stone.ogg"
+  },
+  "recommended_camera": {
+    "fov": 60,
+    "tilt_degrees": 0,
+    "cinematic_dof": true
+  }
+}

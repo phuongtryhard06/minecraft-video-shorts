@@ -1,0 +1,52 @@
+{
+  "video_id": "En4ZYnf5g6A",
+  "title": "Đăng ký",
+  "author": "Miuuu Shorts",
+  "language": "vi",
+  "total_segments": 7,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "Aphmau đang đi dạo trong làng",
+      "speaker": "narrator"
+    },
+    {
+      "start": 2.5,
+      "end": 5.8,
+      "text": "Đột nhiên một tộc người tí hon xuất hiện",
+      "speaker": "narrator"
+    },
+    {
+      "start": 5.8,
+      "end": 9.2,
+      "text": "Họ tìm thấy một lối đi bí mật!",
+      "speaker": "narrator"
+    },
+    {
+      "start": 9.2,
+      "end": 14.0,
+      "text": "Ôi không, họ chui thẳng vào bụng Aphmau!",
+      "speaker": "aphmau"
+    },
+    {
+      "start": 14.0,
+      "end": 19.5,
+      "text": "Bụng mình đau quá, có chuyện gì đang xảy ra vậy?!",
+      "speaker": "aphmau"
+    },
+    {
+      "start": 19.5,
+      "end": 25.0,
+      "text": "Tộc người tí hon bắt đầu xây dựng căn cứ bên trong!",
+      "speaker": "narrator"
+    },
+    {
+      "start": 25.0,
+      "end": 31.8,
+      "text": "Làm sao để đưa họ ra ngoài đây? Đăng ký kênh giúp mình nhé!",
+      "speaker": "aphmau"
+    }
+  ],
+  "parsed_from": "transcript_raw.json"
+}

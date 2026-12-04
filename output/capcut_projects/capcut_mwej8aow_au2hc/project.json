@@ -1,0 +1,77 @@
+{
+  "id": "capcut_mwej8aow_au2hc",
+  "name": "Minecraft Short",
+  "updated_at": "2026-11-14T17:34:26.352Z",
+  "scenes": [
+    {
+      "id": "builtin_scene_1",
+      "title": "Cảnh 1 · Mở đầu: Kho báu ngoài trời",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    },
+    {
+      "id": "builtin_scene_2",
+      "title": "Cảnh 2 · Cao trào: Cổng Địa Ngục & Herobrine",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    },
+    {
+      "id": "builtin_scene_3",
+      "title": "Cảnh 3 · Ngừng nhịp: Creeper áp sát",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    },
+    {
+      "id": "builtin_scene_4",
+      "title": "Cảnh 4 · Bùng nổ: TNT hất văng lên trời",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    },
+    {
+      "id": "builtin_scene_5",
+      "title": "Cảnh 5 · Kết thúc: Rơi hồ nước & CTA",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    },
+    {
+      "id": "ai_scene_1",
+      "title": "Cảnh 1 · [Steve]: Chay di!",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    },
+    {
+      "id": "ai_scene_2",
+      "title": "Cảnh 2 · [Alex]: Min da san sang!",
+      "autoLibraryScene": true,
+      "assets": {
+        "video": [],
+        "image": [],
+        "audio": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "$schema": "./short_card_schema.json",
+  "channel": {
+    "handle": "@hackkertop1vc",
+    "name": "Miuuu Shorts",
+    "url": "https://www.youtube.com/@hackkertop1vc"
+  },
+  "scraped_at": "2026-11-12T06:15:00Z",
+  "total_shorts": 16,
+  "shorts": [
+    {
+      "video_id": "mUkzOZU1Aek",
+      "title": "Thử Thách Đấm Bức Tường Đá",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/mUkzOZU1Aek",
+      "metrics": {
+        "views": "78,501",
+        "duration_seconds": 41.3
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/mUkzOZU1Aek_thumb.jpg",
+        "video_proof_mp4": "output/scraped_shorts/proofs/mUkzOZU1Aek_proof.mp4"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "High-stakes unbreakable stone wall challenge with ticking countdown timer and hidden mystery chest",
+        "pacing_shot_interval": "1.6s rapid cut interval between successive punch upgrades and wall fracture impacts",
+        "subtitle_style": "Upper-third kinetic bouncing subtitles in vibrant yellow with bold black outline",
+        "audio_tone": "High-energy comedic gaming narration with cartoon punch SFX and resonant bedrock clink"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [mUkzOZU1Aek] Thử Thách Đấm Bức Tường Đá\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Steve (expressive voxel rig), Herobrine (glowing white eyes rig) (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Deep underground bedrock cavern with mossy cobblestone and glowing redstone torch accents.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Camera pushes rapidly in on massive bedrock wall. Steve stares in disbelief at glowing mystery chest.",
+            "voiceover": "Thử thách đấm bức tường đá lấy kho báu triệu đô bắt đầu ngay bây giờ!",
+            "sfx": "High-pitch comedic sting followed by heavy stone clink"
+          },
+          {
+            "timestamp": "00:03-00:15",
+            "action": "Steve delivers rapid flurry of punches; hands turn cartoonishly swollen and red. Switches to iron pickaxe.",
+            "voiceover": "Đấm bằng tay không xi nhê gì cả, phải lên đời vũ khí hạng nặng thôi anh em!",
+            "sfx": "Rapid cartoon slap sounds then metallic anvil pickaxe strike"
+          },
+          {
+            "timestamp": "00:15-00:28",
+            "action": "Herobrine appears surrounded by electric cyan particle aura, unleashing a powered Netherite smash.",
+            "voiceover": "Herobrine xuất hiện trợ chiến, một đấm duy nhất nứt toác toàn bộ bức tường!",
+            "sfx": "Thunderous explosion with rock shatter particle burst"
+          },
+          {
+            "timestamp": "00:28-00:41",
+            "action": "The wall crumbles into glowing fragments revealing diamond crown. End-screen CTA triggers.",
+            "voiceover": "Kho báu đã mở! Đừng quên bấm Like và Đăng ký kênh để đón xem thử thách tiếp theo nhé!",
+            "sfx": "Triumphant fanfare, coin jingle, and cartoon button click pop"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "W8zWaWuu-30",
+      "title": "GIúp Herobrine  CÓ Sức Mạnh  Đập Vỡ Rương Đá Chứa Kho Báu",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/W8zWaWuu-30",
+      "metrics": {
+        "views": "62,340",
+        "duration_seconds": 35.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/W8zWaWuu-30_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Herobrine is weakened to half a heart, standing before a chained ancient runic stone chest",
+        "pacing_shot_interval": "1.5s interval transitions showing potion gathering and power leveling progression",
+        "subtitle_style": "Upper-third kinetic typography subtitles in vibrant yellow with heavy black stroke outline",
+        "audio_tone": "Energetic gaming commentary with magic potion chimes, anvil strikes, and electric bass swells"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [W8zWaWuu-30] GIúp Herobrine  CÓ Sức Mạnh  Đập Vỡ Rương Đá Chứa Kho Báu\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Herobrine (weakened vs awakened mode), Cave Creeper (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Ancient underground dungeon shrine with cracked stone bricks and soul fire lanterns.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Camera drops from ceiling showing Herobrine shivering with low health indicator above head.",
+            "voiceover": "Herobrine mất hết sức mạnh, liệu có mở được rương báu cổ xưa này không?",
+            "sfx": "Heartbeat pulse sound effect and low rumble"
+          },
+          {
+            "timestamp": "00:03-00:18",
+            "action": "Herobrine brews glowing strength potion, lightning strikes cauldron as he drinks it.",
+            "voiceover": "Pha chế ngay thần dược sức mạnh, hấp thụ tinh hoa sấm sét để hồi phục!",
+            "sfx": "Potion bubbling and lightning thunder crack"
+          },
+          {
+            "timestamp": "00:18-00:35",
+            "action": "Awakened Herobrine slams runic chest, releasing shower of emeralds. End-screen CTA displays.",
+            "voiceover": "Sức mạnh đã trở lại! Bấm Like và Subscribe để tiếp thêm năng lượng cho Herobrine!",
+            "sfx": "Magic chime burst and triumphant horn"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "QeztvIR3OeE",
+      "title": "Thân Hình Của Người Phụ Nữ Đảm Đang",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/QeztvIR3OeE",
+      "metrics": {
+        "views": "91,200",
+        "duration_seconds": 38.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/QeztvIR3OeE_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Alex in farm kitchen juggling 10 cakes simultaneously while hungry zombies breach the perimeter fence",
+        "pacing_shot_interval": "1.7s dynamic camera whip pans between baking frenzy and defensive trap deployment",
+        "subtitle_style": "Upper-third lively bouncy subtitles in bright yellow with bold black border",
+        "audio_tone": "Whimsical cartoon comedy soundtrack with farm animal noises and high-tempo vocal delivery"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [QeztvIR3OeE] Thân Hình Của Người Phụ Nữ Đảm Đang\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Alex (chef apron voxel rig), Zombie Swarm (comic expressions) (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Voxel farmhouse kitchen surrounded by golden wheat fields and rustic fences.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Close-up on Alex flipping 3 cakes in midair with a wooden shovel. Alarm klaxon rings.",
+            "voiceover": "Vừa làm bánh vừa phải chống lại bầy zombie đang bao vây nông trại!",
+            "sfx": "Whimsical slide whistle and distant zombie groans"
+          },
+          {
+            "timestamp": "00:03-00:20",
+            "action": "Alex hurls hot pies like frisbees into zombie faces, knocking them backward cartoonishly.",
+            "voiceover": "Bánh kem nóng hổi bay thẳng vào mặt quái vật, một phát trúng mười tên!",
+            "sfx": "Cartoon splat noises and funny bowling pin crash"
+          },
+          {
+            "timestamp": "00:20-00:38",
+            "action": "Alex wipes forehead proudly as farm is secured, setting feast on table. CTA triggers.",
+            "voiceover": "Nông trại đã an toàn! Nhấn nút Like và Đăng ký kênh ủng hộ Alex nhé!",
+            "sfx": "Cheerful bell chime and button click sound"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "9I8tlSbpZmI",
+      "title": "Giúp Các Em Bé Chọn Giữa Bố Và Mẹ",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/9I8tlSbpZmI",
+      "metrics": {
+        "views": "115,000",
+        "duration_seconds": 42.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/9I8tlSbpZmI_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Baby Steve and Baby Alex stand on a floating split platform with Dad on the left and Mom on the right",
+        "pacing_shot_interval": "1.6s emotional dilemma cuts alternating between choices and comedic obstacle reactions",
+        "subtitle_style": "Upper-third kinetic subtitles in warm pastel yellow with clean black border",
+        "audio_tone": "Emotional acoustic piano motif shifting dynamically into upbeat cartoon fanfare"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [9I8tlSbpZmI] Giúp Các Em Bé Chọn Giữa Bố Và Mẹ\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Baby Steve (cute mini rig), Baby Alex (cute mini rig), Mom & Dad rigs (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Floating colorful rainbow bridge suspended over fluffy pastel cloudscape.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Split-screen camera dolly showing two cute baby characters with question marks floating above.",
+            "voiceover": "Tình huống khó xử: các em bé sẽ chọn về bên bố hay về bên mẹ?",
+            "sfx": "Cute bell chime and emotional piano chord"
+          },
+          {
+            "timestamp": "00:03-00:22",
+            "action": "Dad offers diamond sword toy; Mom offers freshly baked golden cookies. Babies waver comically.",
+            "voiceover": "Bố thì có kiếm kim cương cực ngầu, còn mẹ thì có bánh quy socola thơm nức mũi!",
+            "sfx": "Sword unsheathe clink and appetizing food shimmer SFX"
+          },
+          {
+            "timestamp": "00:22-00:42",
+            "action": "Babies hug both parents together as rainbow bridge unites into giant heart. CTA appears.",
+            "voiceover": "Gia đình sum vầy là hạnh phúc nhất! Hãy bấm Like và Đăng ký kênh ngay nhé!",
+            "sfx": "Heartfelt fanfare and playful pop sound"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "AjClkHp6CfQ",
+      "title": "Cuộc Đua Của Superman Và Tia Chớp",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/AjClkHp6CfQ",
+      "metrics": {
+        "views": "84,200",
+        "duration_seconds": 33.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/AjClkHp6CfQ_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Voxel Superman and The Flash crouch in starting blocks on a neon obsidian track with countdown lights",
+        "pacing_shot_interval": "1.4s ultra-fast whip pans and dynamic motion streaks through iconic biomes",
+        "subtitle_style": "Upper-third kinetic lightning subtitles in energetic yellow with bold dark outline",
+        "audio_tone": "Sonic boom sound effects, turbo revving, and high-octane sports commentary"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [AjClkHp6CfQ] Cuộc Đua Của Superman Và Tia Chớp\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Superman (cape physics rig), The Flash (lightning trail rig) (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Grand Minecraft stadium track spanning from Nether fortress to End dimension portal.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Speed zoom onto starting blocks. Redstone lamps switch from red to green in flash.",
+            "voiceover": "Cuộc đua thế kỷ giữa Siêu Nhân và Tia Chớp trên đường đua tử thần!",
+            "sfx": "Starting buzzer and engine spool sound"
+          },
+          {
+            "timestamp": "00:03-00:18",
+            "action": "The Flash blurs across water biomes; Superman flies supersonic overhead creating sonic rings.",
+            "voiceover": "Tia Chớp chạy lướt trên mặt nước cực nhanh, Siêu Nhân bứt phá trên bầu trời!",
+            "sfx": "Sonic boom whoosh and electric sparks"
+          },
+          {
+            "timestamp": "00:18-00:33",
+            "action": "Both cross finish line simultaneously in photo-finish explosion. End-screen CTA triggers.",
+            "voiceover": "Bất phân thắng bại! Bạn bầu chọn cho ai thắng? Nhấn Like và Đăng ký ngay!",
+            "sfx": "Fireworks burst and crowd cheer applause"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "q3CDBxITcEM",
+      "title": "Giúp Alex Giải Cứu Steve Bị Ác Quỷ Giam Cầm",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/q3CDBxITcEM",
+      "metrics": {
+        "views": "120,400",
+        "duration_seconds": 44.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/q3CDBxITcEM_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Steve trapped in an obsidian cage dangling over a bubbling Nether lava ocean as a demon boss laughs",
+        "pacing_shot_interval": "1.8s suspenseful action cuts showcasing platform parkour and bow-sniping",
+        "subtitle_style": "Upper-third dramatic kinetic typography subtitles in glowing yellow with thick black outline",
+        "audio_tone": "Deep cinematic tension score with bubbling lava ambience and heroic orchestral swell"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [q3CDBxITcEM] Giúp Alex Giải Cứu Steve Bị Ác Quỷ Giam Cầm\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Alex (archer hero rig), Steve (captive rig), Nether Demon Boss (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Crimson Nether fortress cavern with dripping magma and hanging iron chains.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Dramatic upward tilt revealing dangling obsidian cage swaying inches above molten lava.",
+            "voiceover": "Steve đang cận kề cái chết dưới hầm ngục nham thạch của quỷ dữ!",
+            "sfx": "Lava bubble hiss and ominous demon laughter"
+          },
+          {
+            "timestamp": "00:03-00:25",
+            "action": "Alex executes precision wall jumps across basalt pillars, shooting enchanted spectral arrows at chains.",
+            "voiceover": "Alex xuất trận với cây cung thần, bắn đứt dây xích giải cứu đồng đội!",
+            "sfx": "Bow string twang and metallic chain snap"
+          },
+          {
+            "timestamp": "00:25-00:44",
+            "action": "Steve catches Alex's hand, leaping through Nether portal as demon fortress collapses. CTA displays.",
+            "voiceover": "Cú thoát hiểm ngoạn mục trong gang tấc! Bấm Like và Đăng ký kênh để ủng hộ đôi bạn nhé!",
+            "sfx": "Portal warp whoosh and triumphant brass anthem"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "-zX3aLu_BcU",
+      "title": "Herobrine Tập Luyện Để Đánh Tại Tên Khổng Lồ",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/-zX3aLu_BcU",
+      "metrics": {
+        "views": "98,600",
+        "duration_seconds": 37.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/-zX3aLu_BcU_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Colossal 50-block-high Titan Zombie stomps into view, uprooting village houses with one kick",
+        "pacing_shot_interval": "1.6s training montage pacing featuring boulder-punching and iron golem bench presses",
+        "subtitle_style": "Upper-third kinetic motivational subtitles in punchy yellow with solid black stroke",
+        "audio_tone": "Heavy rhythmic drum beats and brass cadence inspired by classic training montages"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [-zX3aLu_BcU] Herobrine Tập Luyện Để Đánh Tại Tên Khổng Lồ\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Herobrine (training sweatband rig), Titan Giant Zombie (massive scale) (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: High mountain peak training ring overlooking ruined village valley.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Camera shakes vigorously as giant shadow engulfs the screen; massive foot slams ground.",
+            "voiceover": "Tên khổng lồ đang phá hủy ngôi làng, Herobrine bắt đầu khóa huấn luyện khắc nghiệt!",
+            "sfx": "Earthquake thud and screaming villagers"
+          },
+          {
+            "timestamp": "00:03-00:20",
+            "action": "Herobrine lifts two Iron Golems overhead, punches diamond boulders until they shatter.",
+            "voiceover": "Nâng tạ bằng người sắt, rèn luyện nắm đấm thép không ngừng nghỉ!",
+            "sfx": "Heavy metallic strain and boulder shattering impact"
+          },
+          {
+            "timestamp": "00:20-00:37",
+            "action": "Herobrine charges forward and delivers a skyward uppercut sending the titan flying. CTA appears.",
+            "voiceover": "Một cú đấm trời giáng hạ gục tên khổng lồ! Hãy bấm Like và Đăng ký kênh nhé!",
+            "sfx": "Mega impact boom and celebratory trumpet fanfare"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "eT5WEITMbfQ",
+      "title": "Giúp Nữ Hoàng Băng Giá Tìm Lại Cơ Thể Của Mình",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/eT5WEITMbfQ",
+      "metrics": {
+        "views": "74,100",
+        "duration_seconds": 39.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/eT5WEITMbfQ_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Ice Queen Elsa voxel head detached, rolling down a steep snowy alpine slope dodging polar bears",
+        "pacing_shot_interval": "1.6s comedy obstacle course cuts with pinball-like bounces and ice slides",
+        "subtitle_style": "Upper-third crisp winter-themed yellow subtitles with black outer stroke",
+        "audio_tone": "Playful orchestral pizzicato with ice crackle SFX, comical slide whistles, and upbeat narration"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [eT5WEITMbfQ] Giúp Nữ Hoàng Băng Giá Tìm Lại Cơ Thể Của Mình\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Ice Queen Elsa (head & body rigs), Curious Polar Bear cubs (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Frozen glacial peak with sparkling packed ice slopes and pine forest valleys.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Camera tracks rolling ice head screaming comically as it navigates icy bumps.",
+            "voiceover": "Nữ hoàng băng giá bất ngờ bị thất lạc phần thân dưới, phải làm sao đây?",
+            "sfx": "Slide whistle descending tone and icy skid sound"
+          },
+          {
+            "timestamp": "00:03-00:22",
+            "action": "The head bounces off bouncy snow blocks, slips through polar bear legs, and slides down frozen river.",
+            "voiceover": "Băng qua đồi tuyết hiểm trở, né tránh bầy gấu Bắc Cực tò mò!",
+            "sfx": "Boing sound and cartoon bear growl"
+          },
+          {
+            "timestamp": "00:22-00:39",
+            "action": "Head lands perfectly onto crystal dress body; magical snowflake shockwave erupts. CTA triggers.",
+            "voiceover": "Đã tìm lại cơ thể hoàn chỉnh! Hãy nhấn Like và Đăng ký kênh để đón xem tập mới!",
+            "sfx": "Magical chime burst and happy music resolution"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "s6WuIpefrXo",
+      "title": "Herobrine Và Anh Em Bị Ma Nữ Truy Sát",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/s6WuIpefrXo",
+      "metrics": {
+        "views": "132,000",
+        "duration_seconds": 45.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/s6WuIpefrXo_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Midnight in the haunted dark oak forest; red fog rolls in with an eerie spectral witch laugh",
+        "pacing_shot_interval": "1.5s fast-paced horror-comedy chase cuts with sudden comedic reversals",
+        "subtitle_style": "Upper-third kinetic spooky subtitles in bright yellow with solid black shadow",
+        "audio_tone": "Spooky violin stabs blended with hilarious slapstick cartoon vocal commentary"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [s6WuIpefrXo] Herobrine Và Anh Em Bị Ma Nữ Truy Sát\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Herobrine rig, Steve & Alex rigs, Spectral Witch (floating purple aura) (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Haunted Dark Oak forest with twisted vines, giant mushrooms, and glowing jack-o-lanterns.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Camera pushes through eerie red fog. Three characters freeze in terror as witch swoops overhead.",
+            "voiceover": "Nửa đêm đi lạc vào rừng ma quái, đụng độ ngay phù thủy bóng đêm!",
+            "sfx": "Creepy screech and sudden orchestral sting"
+          },
+          {
+            "timestamp": "00:03-00:25",
+            "action": "Comedic chase scene: characters trip over roots, throw pumpkin pies at witch, scramble into cabin.",
+            "voiceover": "Chạy nhanh kẻo bị biến thành ếch! Steve ném luôn cả chiếc bánh bí ngô!",
+            "sfx": "Frantic cartoon scurrying footsteps and pie splat"
+          },
+          {
+            "timestamp": "00:25-00:45",
+            "action": "Characters turn on sunlight redstone switch; witch dissolves into harmless bats. CTA shows.",
+            "voiceover": "Ánh sáng đã đẩy lùi bóng tối! Đừng quên bấm Like và Đăng ký để không bỏ lỡ video mới!",
+            "sfx": "Redstone click, daylight chime, and triumphant cheer"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "o7oQWSM_pAw",
+      "title": "Cuộc Thi Ném Bóng Của Những Người Mạnh Nhất Thế Giới",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/o7oQWSM_pAw",
+      "metrics": {
+        "views": "67,800",
+        "duration_seconds": 36.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/o7oQWSM_pAw_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Gigantic bedrock bowling lane stretching 100 blocks with explosive TNT barrels as bowling pins",
+        "pacing_shot_interval": "1.6s sports showcase cuts following ball spin physics and dramatic slow-motion strikes",
+        "subtitle_style": "Upper-third kinetic sports broadcast subtitles in vibrant yellow with black outline",
+        "audio_tone": "Booming stadium announcer style with rolling thunder ball SFX and mega explosion strikes"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [o7oQWSM_pAw] Cuộc Thi Ném Bóng Của Những Người Mạnh Nhất Thế Giới\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Steve The Powerlifter, Iron Golem Contestant, Herobrine Finalist (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Grand bedrock bowling arena packed with cheering voxel spectators in neon stands.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Wide sweep of 100-block bedrock lane lined with roaring crowd and TNT pin pyramid.",
+            "voiceover": "Giải vô địch ném bóng bowling TNT lớn nhất thế giới Minecraft chính thức khởi tranh!",
+            "sfx": "Stadium air horn and roaring crowd cheers"
+          },
+          {
+            "timestamp": "00:03-00:18",
+            "action": "Iron Golem rolls a 10-ton obsidian sphere down the lane at supersonic speed.",
+            "voiceover": "Người sắt tung cú ném thần sầu, quả cầu obsidian lao đi như tên bắn!",
+            "sfx": "Heavy rolling rumble and metal scraping"
+          },
+          {
+            "timestamp": "00:18-00:36",
+            "action": "The sphere smashes center pin; massive non-destructive colorful particle explosion erupts. CTA triggers.",
+            "voiceover": "Một cú Strike tuyệt đỉnh nổ tung cầu trường! Nhấn Like và Đăng ký kênh ngay nhé!",
+            "sfx": "Massive explosion sound, celebratory whistle, and button pop"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "4mte1KIF3GU",
+      "title": "Giúp Aphmau CHọn Đúng Cơ Thể Của Mình",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/4mte1KIF3GU",
+      "metrics": {
+        "views": "105,300",
+        "duration_seconds": 40.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/4mte1KIF3GU_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Aphmau stands before 3 glowing Nether portals: mermaid tail on left, cyber armor in center, angel wings on right",
+        "pacing_shot_interval": "1.7s choice-based countdown pacing with comedic try-on animation clips",
+        "subtitle_style": "Upper-third sparkling kinetic subtitles in warm pastel yellow with clean dark outline",
+        "audio_tone": "Magical chime arpeggios shifting into playful game-show voting music"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [4mte1KIF3GU] Giúp Aphmau CHọn Đúng Cơ Thể Của Mình\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Aphmau (custom cute voxel rig), Magic Portal Guardian Cat (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Enchanted fairy crystal cavern with hanging wisteria blossoms and luminous water ponds.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Camera dollys around Aphmau looking curiously at three swirling colored portals.",
+            "voiceover": "Aphmau đứng trước 3 cánh cổng ma thuật, đâu mới là trang phục chuẩn nhất?",
+            "sfx": "Magic portal humming and fairy chime harp"
+          },
+          {
+            "timestamp": "00:03-00:22",
+            "action": "Aphmau tries the mermaid tail and flops hilariously on dry land; then tests cyber jetpack.",
+            "voiceover": "Đuôi cá thì bơi giỏi nhưng lên cạn thì bó tay, giáp công nghệ thì bay quá đà!",
+            "sfx": "Comedic flopping splash and mini rocket sputter"
+          },
+          {
+            "timestamp": "00:22-00:40",
+            "action": "Aphmau equips celestial angel wings, soaring majestically over crystal lake. CTA displays.",
+            "voiceover": "Đôi cánh thiên thần quá hoàn hảo! Bình chọn cho bộ nào? Bấm Like và Đăng ký ngay!",
+            "sfx": "Angelic choir synth and sparkling pop"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "gJSE2zoOiWU",
+      "title": "Steve Và Gia Đình Vô Tâm Của Mình",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/gJSE2zoOiWU",
+      "metrics": {
+        "views": "89,500",
+        "duration_seconds": 43.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/gJSE2zoOiWU_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Steve returns home carrying a backpack overflowing with diamonds, but family is mesmerized by tablet screens",
+        "pacing_shot_interval": "1.8s situational comedy beats contrasting Steve's excitement with deadpan reactions",
+        "subtitle_style": "Upper-third narrative dialogue subtitles in bright yellow with sharp black stroke",
+        "audio_tone": "Playful sitcom jazz with cartoon sigh effects, device boops, and comedic timing"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [gJSE2zoOiWU] Steve Và Gia Đình Vô Tâm Của Mình\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Steve (tired miner rig), Alex (scrolling voxel phone), Baby Steve (gaming rig) (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Cozy wooden cabin living room with roaring fireplace and modern voxel gadget props.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Steve kicks open front door shouting happily with chest full of sparkling diamonds.",
+            "voiceover": "Steve vừa đào được cả rương kim cương sau 100 ngày khổ luyện dưới lòng đất!",
+            "sfx": "Door slam, cheerful shout, and diamond chime sparkle"
+          },
+          {
+            "timestamp": "00:03-00:24",
+            "action": "Steve tries waving diamonds in front of Alex and baby, who both swat him away without looking up.",
+            "voiceover": "Nhưng cả nhà mải mê lướt điện thoại, không ai thèm để ý một câu!",
+            "sfx": "Phone notification ding and cartoon comical crickets chirp"
+          },
+          {
+            "timestamp": "00:24-00:43",
+            "action": "Steve turns off the house Wi-Fi router; family immediately drops phones and rushes to hug him. CTA triggers.",
+            "voiceover": "Rút dây mạng là hiệu quả tức thì! Hãy bấm Like và Đăng ký kênh nếu thấy quen thuộc nhé!",
+            "sfx": "Power switch click, happy laughter, and button click pop"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "umLCK-7Na-8",
+      "title": "Bài Học Tiền Không Phải Là Tất Cả  Của Bố Con Anh Nông Dân",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/umLCK-7Na-8",
+      "metrics": {
+        "views": "142,000",
+        "duration_seconds": 48.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/umLCK-7Na-8_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Poor farmer discovers a shimmering golden seed that transforms his humble dirt crop into pure gold blocks",
+        "pacing_shot_interval": "1.8s thoughtful narrative cuts balancing wealth temptation and moral resolution",
+        "subtitle_style": "Upper-third storytelling subtitles in warm yellow with soft dark contour",
+        "audio_tone": "Warm acoustic guitar fingerpicking evolving into heartwarming melodic conclusion"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [umLCK-7Na-8] Bài Học Tiền Không Phải Là Tất Cả  Của Bố Con Anh Nông Dân\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Farmer Father (weathered straw hat rig), Young Son rig (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Rustic rural farmstead at sunset surrounded by golden wheat fields and grazing sheep.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Low angle shot of glowing golden wheat plant sprouting rapidly from rich soil under sunset.",
+            "voiceover": "Hạt giống thần kỳ biến cả thửa ruộng nghèo thành những khối vàng rực rỡ!",
+            "sfx": "Shimmering magic sparkle and warm acoustic chord"
+          },
+          {
+            "timestamp": "00:03-00:26",
+            "action": "Father trades gold blocks for luxurious mansions, but son misses their simple bread-baking days together.",
+            "voiceover": "Có nhiều tiền nhưng không còn những bữa cơm gia đình đầm ấm rộn tiếng cười.",
+            "sfx": "Coin clinking fading into nostalgic wind breeze"
+          },
+          {
+            "timestamp": "00:26-00:48",
+            "action": "Father realizes mistake, plants real wheat seeds again as they bake fresh bread together. CTA shows.",
+            "voiceover": "Tình cảm gia đình mới là vô giá! Bấm Like và Đăng ký kênh để lan tỏa thông điệp ý nghĩa này!",
+            "sfx": "Bread crunch SFX, joyful laughter, and bell resolution"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "UBfrnjgt2GM",
+      "title": "Mr Beat  Thể Hiện Skill Dạng Háng Và Cái Kết",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/UBfrnjgt2GM",
+      "metrics": {
+        "views": "156,000",
+        "duration_seconds": 31.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/UBfrnjgt2GM_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Voxel MrBeast parody attempts a daring gymnastics split between two moving minecarts spanning over a lava trench",
+        "pacing_shot_interval": "1.3s hyper-kinetic meme cuts with exaggerated face morphs and rapid sound bites",
+        "subtitle_style": "Upper-third bold kinetic meme subtitles in high-visibility yellow with black outline",
+        "audio_tone": "Vine boom meme sound effects, comical trombone stings, and hyper-enthusiastic narration"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [UBfrnjgt2GM] Mr Beat  Thể Hiện Skill Dạng Háng Và Cái Kết\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Mr Beat (blue hoodie voxel parody), Camera crew voxel villagers (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Nether lava stunts arena with parallel minecart rail lines and stadium floodlights.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Dynamic snap zoom onto Mr Beat standing in between two minecarts rolling side-by-side.",
+            "voiceover": "Thử thách dạng háng trên 2 xe goòng đang chạy qua biển nham thạch!",
+            "sfx": "Vine boom sound and speeding minecart wheels on rails"
+          },
+          {
+            "timestamp": "00:03-00:16",
+            "action": "The rails begin to diverge; Mr Beat stretches into full 180-degree split screaming comically.",
+            "voiceover": "Hai đường ray bắt đầu rẽ nhánh, đôi chân kéo dãn tới giới hạn vật lý!",
+            "sfx": "Rubber stretch sound effect and cartoon scream"
+          },
+          {
+            "timestamp": "00:16-00:31",
+            "action": "He lands smoothly on an inflatable slime block mattress right before the lava. CTA triggers.",
+            "voiceover": "Cái kết an toàn ngoài sức tưởng tượng! Đừng quên bấm Like và Đăng ký kênh ngay nhé!",
+            "sfx": "Boing bounce sound, crowd cheering, and button pop"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "0X1eFervGtI",
+      "title": "Hành Trình Alex Và  Người Bạn Của Mình Lên Thiên Đàng",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/0X1eFervGtI",
+      "metrics": {
+        "views": "110,200",
+        "duration_seconds": 46.0
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/0X1eFervGtI_thumb.jpg"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Cloud staircase reaching beyond sky build limit Y=320, with golden angel wings hovering on high pedestal",
+        "pacing_shot_interval": "1.7s soaring adventure cuts tracking vertical leap parkour across cloud platforms",
+        "subtitle_style": "Upper-third radiant yellow kinetic subtitles with crisp black border",
+        "audio_tone": "Soaring synth choir, celestial harp arpeggios, rushing wind, and uplifting narration"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [0X1eFervGtI] Hành Trình Alex Và  Người Bạn Của Mình Lên Thiên Đàng\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Alex (adventurer rig with backpack), Pet Dog (flying angel wings) (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: High altitude sky biome above fluffy white voxel clouds illuminated by golden dawn sunlight.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Vertical camera pan following spiral crystal cloud stairs ascending into golden morning sky.",
+            "voiceover": "Hành trình chinh phục 1000 bậc thang mây để chạm tay vào thiên đàng!",
+            "sfx": "Angelic choir chord and wind rushing through clouds"
+          },
+          {
+            "timestamp": "00:03-00:25",
+            "action": "Alex and her dog jump across bouncy cloud blocks, dodging lightning storms and wind gusts.",
+            "voiceover": "Vượt qua tầng mây sấm sét, từng bước nhảy đòi hỏi độ chính xác tuyệt đối!",
+            "sfx": "Cloud bounce boing and distant thunder roll"
+          },
+          {
+            "timestamp": "00:25-00:46",
+            "action": "They reach the golden paradise temple at the summit, taking in the magnificent view. CTA displays.",
+            "voiceover": "Đỉnh vinh quang đã thuộc về những người kiên trì! Nhấn Like và Đăng ký kênh để đồng hành nhé!",
+            "sfx": "Triumphant celestial symphony and cartoon button click pop"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "En4ZYnf5g6A",
+      "title": "Aphmau Bị Tộc Người Tí Hon Chui Vào Bụng #shorts #xuhuong #minecraft",
+      "channel": {
+        "handle": "@hackkertop1vc",
+        "name": "Miuuu Shorts",
+        "url": "https://www.youtube.com/@hackkertop1vc"
+      },
+      "url": "https://youtube.com/shorts/En4ZYnf5g6A",
+      "metrics": {
+        "views": "23,724,712",
+        "duration_seconds": 49.6
+      },
+      "proofs": {
+        "thumbnail_image": "output/scraped_shorts/proofs/En4ZYnf5g6A_thumb.jpg",
+        "video_proof_mp4": "output/scraped_shorts/proofs/En4ZYnf5g6A_proof.mp4"
+      },
+      "retention_mechanisms": {
+        "hook_0_3s": "Aphmau wakes up with tummy rumbling as miniature microscopic Steve mob swarm burrows inside",
+        "pacing_shot_interval": "1.8s comedic medical adventure cuts contrasting external belly with interior cavern",
+        "subtitle_style": "Upper-third kinetic bouncing yellow subtitles with bold solid black stroke outline",
+        "audio_tone": "Expressive fast-paced Vietnamese character comedy narration with squishy comic SFX"
+      },
+      "reconstruction_prompt": {
+        "master_prompt": "# 3D MINECRAFT ANIMATION RECONSTRUCTION DIRECTIVE\n## Source Reference: [En4ZYnf5g6A] Aphmau Bị Tộc Người Tí Hon Chui Vào Bụng #shorts #xuhuong #minecraft\n- Original Creator: @hackkertop1vc (Miuuu Shorts)\n- Aspect Ratio: 9:16 Vertical (1080x1920) | Pacing: 1.6s cuts\n\n### Tier 1: Core Subject & Character Rigging\n- Rigs: Aphmau (expressive female character rig), Micro-mob Steve swarm (mini rigs) (High-poly voxel models, bendable limbs, expressive 2.5D facial mouth/eye deformation).\n- Anti-artifact rules: Strictly voxel volumetric geometry. No 2D flat doodle, no raw hex color codes.\n\n### Tier 2: Scene Environment & Atmospheric Lighting\n- Environment: Pastel fantasy bedroom shifting to surreal pink voxel stomach cavern.\n- Lighting: Volumetric god-rays, warm ambient fill, dynamic shadow casting, subtle bloom on glowing blocks.\n\n### Tier 3: Kinetic Motion & Camera Blocking\n- 00:00 - 00:03 [Hook]: Rapid push-in camera, high-pitch comedic SFX, character exaggerated reaction.\n- 00:03 - 00:25 [Action]: Snappy camera whip-pans on character movements, dynamic tracking shot.\n- 00:25 - End [CTA]: Camera settles on center stage; end-screen CTA animated overlay triggers (Like button + pill-shaped Subscribe button with white cartoon finger click).\n\n### Tier 4: Audio, Voiceover & Subtitles\n- Narration: High-energy Vietnamese voiceover (18-25 words per 10s shot).\n- Subtitles: Upper-third kinetic bouncing subtitles, Lilita One font, vibrant gold yellow with bold black stroke outline. Safe zone: y <= 70% to avoid YouTube Shorts UI collision.",
+        "shots": [
+          {
+            "timestamp": "00:00-00:03",
+            "action": "Aphmau clutches stomach as comical shock marks burst around her head with sudden sting.",
+            "voiceover": "Bụng Aphmau đột nhiên phát ra tiếng động lạ, chuyện gì đang xảy ra bên trong?",
+            "sfx": "High-pitch comic sting and stomach gurgle SFX"
+          },
+          {
+            "timestamp": "00:03-00:26",
+            "action": "Camera zooms internally: miniature tribe is mining strawberry candy blocks inside her stomach.",
+            "voiceover": "Thì ra cả một bộ tộc tí hon đang cắm trại và khai thác kẹo ngọt bên trong!",
+            "sfx": "Micro pickaxe clinks and funny squeaky laughs"
+          },
+          {
+            "timestamp": "00:26-00:49",
+            "action": "Aphmau drinks magic sparkling soda; bubbles launch tiny tribe safely out into a bowl. CTA triggers.",
+            "voiceover": "Một ngụm nước soda thần kỳ giải quyết xong xuôi! Bấm Like và Đăng ký kênh ngay nhé!",
+            "sfx": "Soda fizz, launch pop, and cheerful fanfare"
+          }
+        ]
+      }
+    }
+  ]
+}

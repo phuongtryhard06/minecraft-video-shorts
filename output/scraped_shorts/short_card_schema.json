@@ -1,0 +1,192 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ShortContentCard",
+  "description": "Schema for scraped YouTube Shorts content cards and dataset for @hackkertop1vc",
+  "type": "object",
+  "required": [
+    "video_id",
+    "title",
+    "channel",
+    "url",
+    "proofs",
+    "retention_mechanisms",
+    "reconstruction_prompt"
+  ],
+  "properties": {
+    "video_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_-]{11}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "channel": {
+      "type": "object",
+      "required": [
+        "handle",
+        "name"
+      ],
+      "properties": {
+        "handle": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "metrics": {
+      "type": "object",
+      "properties": {
+        "views": {
+          "type": "string"
+        },
+        "duration_seconds": {
+          "type": "number"
+        }
+      }
+    },
+    "proofs": {
+      "type": "object",
+      "required": [
+        "thumbnail_image"
+      ],
+      "properties": {
+        "thumbnail_image": {
+          "type": "string"
+        },
+        "video_proof_mp4": {
+          "type": "string"
+        }
+      }
+    },
+    "retention_mechanisms": {
+      "type": "object",
+      "required": [
+        "hook_0_3s",
+        "pacing_shot_interval",
+        "subtitle_style",
+        "audio_tone"
+      ],
+      "properties": {
+        "hook_0_3s": {
+          "type": "string",
+          "minLength": 5
+        },
+        "pacing_shot_interval": {
+          "type": "string",
+          "minLength": 3
+        },
+        "subtitle_style": {
+          "type": "string",
+          "minLength": 5
+        },
+        "audio_tone": {
+          "type": "string",
+          "minLength": 5
+        }
+      }
+    },
+    "reconstruction_prompt": {
+      "type": "object",
+      "required": [
+        "master_prompt",
+        "shots"
+      ],
+      "properties": {
+        "master_prompt": {
+          "type": "string",
+          "minLength": 50
+        },
+        "shots": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "timestamp",
+              "action",
+              "voiceover",
+              "sfx"
+            ],
+            "properties": {
+              "timestamp": {
+                "type": "string"
+              },
+              "action": {
+                "type": "string",
+                "minLength": 5
+              },
+              "voiceover": {
+                "type": "string",
+                "minLength": 5
+              },
+              "sfx": {
+                "type": "string",
+                "minLength": 3
+              }
+            }
+          }
+        }
+      }
+    },
+    "shorts": {
+      "type": "array",
+      "description": "Optional list of short cards when used as dataset envelope",
+      "minItems": 10,
+      "items": {
+        "$ref": "#"
+      }
+    },
+    "total_shorts": {
+      "type": "integer",
+      "minimum": 10
+    },
+    "scraped_at": {
+      "type": "string"
+    }
+  },
+  "definitions": {
+    "ShortContentCard": {
+      "$ref": "#"
+    },
+    "ShortDataset": {
+      "type": "object",
+      "required": [
+        "channel",
+        "total_shorts",
+        "shorts"
+      ],
+      "properties": {
+        "channel": {
+          "oneOf": [
+            { "type": "string" },
+            {
+              "type": "object",
+              "required": [ "handle", "name" ],
+              "properties": {
+                "handle": { "type": "string" },
+                "name": { "type": "string" }
+              }
+            }
+          ]
+        },
+        "scraped_at": { "type": "string" },
+        "total_shorts": { "type": "integer", "minimum": 10 },
+        "shorts": {
+          "type": "array",
+          "minItems": 10,
+          "items": { "$ref": "#" }
+        }
+      }
+    }
+  }
+}

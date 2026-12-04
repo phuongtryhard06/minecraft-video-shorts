@@ -1,0 +1,35 @@
+{
+  "id": "village_square",
+  "name": "Plains Village Meeting Square",
+  "dimension": "overworld",
+  "lighting": {
+    "sky_color": "#8AB4F8",
+    "fog_color": "#D2E3FC",
+    "ambient_light": 0.95,
+    "sun_inclination_degrees": 45,
+    "shadow_softness": 0.4
+  },
+  "atmosphere": {
+    "weather": "clear",
+    "cloud_height": 192,
+    "fog_start": 24,
+    "fog_end": 96
+  },
+  "palette_blocks": [
+    "cobblestone.png",
+    "oak_planks.png",
+    "oak_log.png",
+    "stone.png"
+  ],
+  "audio_stems": {
+    "ambient_bgm": "assets/minecraft/bgm/comedy_pizzicato.mp3",
+    "villager_cue": "assets/minecraft/sfx/villager_idle.ogg",
+    "cat_cue": "assets/minecraft/sfx/cat_purr.ogg",
+    "door_cue": "assets/minecraft/sfx/wooden_door_open.ogg"
+  },
+  "recommended_camera": {
+    "fov": 65,
+    "tilt_degrees": -5,
+    "cinematic_dof": true
+  }
+}

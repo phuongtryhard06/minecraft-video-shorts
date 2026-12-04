@@ -1,0 +1,36 @@
+{
+  "id": "overworld_plains",
+  "name": "Overworld Sunny Plains",
+  "dimension": "overworld",
+  "lighting": {
+    "sky_color": "#78A7FF",
+    "fog_color": "#C0D8FF",
+    "ambient_light": 1.0,
+    "sun_inclination_degrees": 55,
+    "shadow_softness": 0.35
+  },
+  "atmosphere": {
+    "weather": "clear",
+    "cloud_height": 192,
+    "fog_start": 32,
+    "fog_end": 128
+  },
+  "palette_blocks": [
+    "grass_block_top.png",
+    "grass_block_side.png",
+    "dirt.png",
+    "oak_log.png",
+    "oak_leaves.png",
+    "oak_planks.png"
+  ],
+  "audio_stems": {
+    "ambient_bgm": "assets/minecraft/bgm/overworld_ambient.mp3",
+    "footsteps": "assets/minecraft/sfx/footstep_grass.ogg",
+    "wind_cue": null
+  },
+  "recommended_camera": {
+    "fov": 70,
+    "tilt_degrees": -12,
+    "cinematic_dof": true
+  }
+}

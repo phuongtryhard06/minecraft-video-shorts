@@ -1,0 +1,25 @@
+{
+  "video_id": "En4ZYnf5g6A",
+  "title": "Aphmau Bị Tộc Người Tí Hon Chui Vào Bụng #shorts #xuhuong #minecraft",
+  "channel": "Miuuu Shorts",
+  "style_category": "Style M2 (Expressive Character Comedy)",
+  "duration_seconds": 32,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "has_transcript": true,
+  "retention_mechanisms": {
+    "hook_0_3s": "Immediate visual shock opening with high-pitch SFX sting",
+    "pacing": "1.8s average shot transition interval",
+    "subtitles": "Upper-third animated bouncing yellow/white kinetic subtitles with black outline",
+    "audio": "Fast-paced expressive Vietnamese narration + comedic sound effects"
+  },
+  "character_rigs": [
+    "Aphmau (smooth bendable limbs)",
+    "Micro-mob swarm"
+  ],
+  "environment": "Overworld pastel bedroom interior",
+  "key_sfx_cues": [
+    "assets/minecraft/sfx/cat_purr.ogg",
+    "assets/minecraft/sfx/item_pickup.ogg"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-11-12T03:40:43Z",
+  "benchmark_count": 6,
+  "styles_represented": [
+    "Style M1 (Epic Narrative / 3D Cinematic)",
+    "Style M2 (Expressive Character Comedy)",
+    "Style M3 (Cyberpunk / Fast Action Troll)"
+  ],
+  "cards": {
+    "En4ZYnf5g6A": {
+      "title": "Aphmau Bị Tộc Người Tí Hon Chui Vào Bụng #shorts #xuhuong #minecraft",
+      "channel": "Miuuu Shorts",
+      "style_category": "Style M2 (Expressive Character Comedy)",
+      "duration_seconds": 32,
+      "card_path": "assets/minecraft/benchmarks/En4ZYnf5g6A_card.json",
+      "sha256": "674a3bab7f6d7015765ebad6b32aa937b112a57482c48debad5c76d93cf42ae5"
+    },
+    "haYCZGLx140": {
+      "title": "Paw Patrol In Minecraft : Don't Miss The Herobrine Twist! #pawpatrol #minecraft #shorts",
+      "channel": "King Animation Team",
+      "style_category": "Style M1 (Epic Narrative / 3D Cinematic)",
+      "duration_seconds": 45,
+      "card_path": "assets/minecraft/benchmarks/haYCZGLx140_card.json",
+      "sha256": "7264576891d9799bf6f1df704494631dbc6028802a5ffeb2e355f1f9c6fd9be8"
+    },
+    "QBhz0PQg6Fo": {
+      "title": "Baby JJ WON’T Share His Cake! 😂🍰 - MAIZEN Minecraft Animation #shorts #funny",
+      "channel": "Minoku Animation",
+      "style_category": "Style M2 (Expressive Character Comedy)",
+      "duration_seconds": 28,
+      "card_path": "assets/minecraft/benchmarks/QBhz0PQg6Fo_card.json",
+      "sha256": "aed457c4376caddc454775ffa5f8c03dc3fcfc887d6110b2a7f788bc330ad857"
+    },
+    "P5qXlUZThAw": {
+      "title": "Meccha Chameleon Trolls & Noobs 🎨 #batman4014 #minecraft #minecraftanimation #mecchachameleon",
+      "channel": "Batman4014",
+      "style_category": "Style M3 (Cyberpunk / Fast Action Troll)",
+      "duration_seconds": 38,
+      "card_path": "assets/minecraft/benchmarks/P5qXlUZThAw_card.json",
+      "sha256": "b36cd03045b677626bbd32535b1ecbd98d494dcf9851cb0c501fe4e621063856"
+    },
+    "lKSpcKkJk6E": {
+      "title": "Aphmau's Impossible 100-Block Parkour Challenge! #shorts",
+      "channel": "Aphmau Official",
+      "style_category": "Style M2 (Expressive Character Comedy)",
+      "duration_seconds": 35,
+      "card_path": "assets/minecraft/benchmarks/lKSpcKkJk6E_card.json",
+      "sha256": "f8508f725c95e2f589fa96573d471ef18622e7f493dc07324a907196e38624fc"
+    },
+    "M7kL8pQ1zWc": {
+      "title": "Parkour Civilization: Level 100 Jump",
+      "channel": "Evbo Shorts",
+      "style_category": "Style M1 (Epic Narrative / 3D Cinematic)",
+      "duration_seconds": 52,
+      "card_path": "assets/minecraft/benchmarks/M7kL8pQ1zWc_card.json",
+      "sha256": "35638f61f92d9eb589b454d677de4f76b5c7e323c19277b1df615d07622efa9e"
+    }
+  },
+  "transcripts": [
+    "En4ZYnf5g6A_transcript.json"
+  ]
+}

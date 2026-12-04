@@ -1,0 +1,261 @@
+{
+  "mojang_asset_index_id": "34",
+  "scraped_at": "2026-11-12T03:35:28Z",
+  "cues": {
+    "stone_break.ogg": {
+      "description": "Authentic Minecraft stone block digging/breaking sound",
+      "category": "block_interaction",
+      "mojang_key": "minecraft/sounds/dig/stone1.ogg",
+      "mojang_hash": "4ec831592ae2bcbac1b4047a9f9f72a2de5ca834",
+      "cdn_url": "https://resources.download.minecraft.net/4e/4ec831592ae2bcbac1b4047a9f9f72a2de5ca834",
+      "filepath": "assets/minecraft/sfx/stone_break.ogg",
+      "size_bytes": 7434,
+      "sha256": "0f066e00a6bc068038713c66075b24fd033816b5c2f5162ef6d747b87e324a14",
+      "verified": true,
+      "status": "PASS"
+    },
+    "creeper_fuse.ogg": {
+      "description": "Creeper warning hiss / primed fuse ignite sound",
+      "category": "mob",
+      "mojang_key": "minecraft/sounds/random/fuse.ogg",
+      "mojang_hash": "b9a550ba1e028c027557572aeb928b760864efe4",
+      "cdn_url": "https://resources.download.minecraft.net/b9/b9a550ba1e028c027557572aeb928b760864efe4",
+      "filepath": "assets/minecraft/sfx/creeper_fuse.ogg",
+      "size_bytes": 28874,
+      "sha256": "3ce4f8c898d0b388c42e435eb6f71e23bab23dfb51c066ff255b0695b2ebf0f5",
+      "verified": true,
+      "status": "PASS"
+    },
+    "tnt_explode.ogg": {
+      "description": "TNT / Creeper explosion sound effect",
+      "category": "mob",
+      "mojang_key": "minecraft/sounds/random/explode1.ogg",
+      "mojang_hash": "fa85b9e7e54c36c9f9d0249ca739444b5e3bb66c",
+      "cdn_url": "https://resources.download.minecraft.net/fa/fa85b9e7e54c36c9f9d0249ca739444b5e3bb66c",
+      "filepath": "assets/minecraft/sfx/tnt_explode.ogg",
+      "size_bytes": 23161,
+      "sha256": "f5951a4f5ece95d595398c3519ab26044c359bc088a0f0684ee6f1b14c02ebc0",
+      "verified": true,
+      "status": "PASS"
+    },
+    "cat_purr.ogg": {
+      "description": "Domestic cat gentle purring sound",
+      "category": "mob",
+      "mojang_key": "minecraft/sounds/mob/cat/purr1.ogg",
+      "mojang_hash": "bcd162867f2443cb8c7c6a3486ded73d97f089e9",
+      "cdn_url": "https://resources.download.minecraft.net/bc/bcd162867f2443cb8c7c6a3486ded73d97f089e9",
+      "filepath": "assets/minecraft/sfx/cat_purr.ogg",
+      "size_bytes": 26737,
+      "sha256": "cae239b9aec20fc0753b5cb972006017dbdf3baf059f37499cb3c0edd9588e80",
+      "verified": true,
+      "status": "PASS"
+    },
+    "zombie_groan.ogg": {
+      "description": "Zombie aggressive groan / ambient call",
+      "category": "mob",
+      "mojang_key": "minecraft/sounds/mob/zombie/say1.ogg",
+      "mojang_hash": "65b762da90c8b192ee065692fcd50068f571b3fc",
+      "cdn_url": "https://resources.download.minecraft.net/65/65b762da90c8b192ee065692fcd50068f571b3fc",
+      "filepath": "assets/minecraft/sfx/zombie_groan.ogg",
+      "size_bytes": 17748,
+      "sha256": "ddac889bfd974d9f6554cf753b640fddad680e4ef08b569c8a8f97b5bcc8dee8",
+      "verified": true,
+      "status": "PASS"
+    },
+    "skeleton_shoot.ogg": {
+      "description": "Skeleton arrow release / bow snap",
+      "category": "mob",
+      "mojang_key": "minecraft/sounds/random/bow.ogg",
+      "mojang_hash": "4a6c47aa4f8c2cfe3237b250ed19b8714d611fd2",
+      "cdn_url": "https://resources.download.minecraft.net/4a/4a6c47aa4f8c2cfe3237b250ed19b8714d611fd2",
+      "filepath": "assets/minecraft/sfx/skeleton_shoot.ogg",
+      "size_bytes": 7282,
+      "sha256": "3d983f24930734d6d32428b3b722d688b99475d488ab963f0d61107381d04c4a",
+      "verified": true,
+      "status": "PASS"
+    },
+    "villager_idle.ogg": {
+      "description": "Villager iconic 'Hrrr' dialogue sound",
+      "category": "mob",
+      "mojang_key": "minecraft/sounds/mob/villager/idle1.ogg",
+      "mojang_hash": "fd2a15ba3147d954e840e76bffe5ffdd89a07a51",
+      "cdn_url": "https://resources.download.minecraft.net/fd/fd2a15ba3147d954e840e76bffe5ffdd89a07a51",
+      "filepath": "assets/minecraft/sfx/villager_idle.ogg",
+      "size_bytes": 9759,
+      "sha256": "deb6111bec81e11136579994a418f492748fbdac553baefbe3fc52f221b09089",
+      "verified": true,
+      "status": "PASS"
+    },
+    "wooden_door_open.ogg": {
+      "description": "Classic wooden door creak opening sound",
+      "category": "block_interaction",
+      "mojang_key": "minecraft/sounds/random/door_open.ogg",
+      "mojang_hash": "5bb5a04e776d69ca12b1d7bc369975f9bf62e741",
+      "cdn_url": "https://resources.download.minecraft.net/5b/5bb5a04e776d69ca12b1d7bc369975f9bf62e741",
+      "filepath": "assets/minecraft/sfx/wooden_door_open.ogg",
+      "size_bytes": 7536,
+      "sha256": "b60716ee3bb4b9bd971f63ef06d7cb1282539801f3fced860df715f80c4f0754",
+      "verified": true,
+      "status": "PASS"
+    },
+    "chest_open.ogg": {
+      "description": "Loot chest lid squeak opening sound",
+      "category": "block_interaction",
+      "mojang_key": "minecraft/sounds/block/chest/open.ogg",
+      "mojang_hash": "cad8f949f15cc3d22a01b016c22050cf847ca9fc",
+      "cdn_url": "https://resources.download.minecraft.net/ca/cad8f949f15cc3d22a01b016c22050cf847ca9fc",
+      "filepath": "assets/minecraft/sfx/chest_open.ogg",
+      "size_bytes": 9365,
+      "sha256": "76546dea0576f1b89217d0bf7bcb0e2e46e7629e57f04ded7cb157e7dd6d06d2",
+      "verified": true,
+      "status": "PASS"
+    },
+    "anvil_use.ogg": {
+      "description": "Blacksmith anvil hammer strike / item repair",
+      "category": "block_interaction",
+      "mojang_key": "minecraft/sounds/random/anvil_use.ogg",
+      "mojang_hash": "f789417f40eee40b4d8ae6422d78f0ce06a94211",
+      "cdn_url": "https://resources.download.minecraft.net/f7/f789417f40eee40b4d8ae6422d78f0ce06a94211",
+      "filepath": "assets/minecraft/sfx/anvil_use.ogg",
+      "size_bytes": 15836,
+      "sha256": "aeea0842bd682f39f1e03f18bb867ac9dd15e6ecd082125dc659c37821f87e7c",
+      "verified": true,
+      "status": "PASS"
+    },
+    "footstep_grass.ogg": {
+      "description": "Player footstep landing on grass block",
+      "category": "block_interaction",
+      "mojang_key": "minecraft/sounds/step/grass1.ogg",
+      "mojang_hash": "6d68d66730c285e0c866c71b0cfcdf065ad96e42",
+      "cdn_url": "https://resources.download.minecraft.net/6d/6d68d66730c285e0c866c71b0cfcdf065ad96e42",
+      "filepath": "assets/minecraft/sfx/footstep_grass.ogg",
+      "size_bytes": 8002,
+      "sha256": "c1b8f2bc316d7747b8bee882863a0f99c1e098a42e0bb9c845d1a26518e030e0",
+      "verified": true,
+      "status": "PASS"
+    },
+    "footstep_stone.ogg": {
+      "description": "Player footstep landing on smooth stone block",
+      "category": "block_interaction",
+      "mojang_key": "minecraft/sounds/step/stone1.ogg",
+      "mojang_hash": "ef859078b24917d4a9d12e84c2a63d08bef04d97",
+      "cdn_url": "https://resources.download.minecraft.net/ef/ef859078b24917d4a9d12e84c2a63d08bef04d97",
+      "filepath": "assets/minecraft/sfx/footstep_stone.ogg",
+      "size_bytes": 8657,
+      "sha256": "c2df259556168a4ad44ddb739a4e952bf6594c67d2712dc3d9fcde2fbcccf840",
+      "verified": true,
+      "status": "PASS"
+    },
+    "wooden_door.ogg": {
+      "description": "Alias for wooden door sound (backwards compatibility)",
+      "category": "block_interaction",
+      "mojang_key": "minecraft/sounds/random/door_open.ogg",
+      "mojang_hash": "5bb5a04e776d69ca12b1d7bc369975f9bf62e741",
+      "cdn_url": "https://resources.download.minecraft.net/5b/5bb5a04e776d69ca12b1d7bc369975f9bf62e741",
+      "filepath": "assets/minecraft/sfx/wooden_door.ogg",
+      "size_bytes": 7536,
+      "sha256": "b60716ee3bb4b9bd971f63ef06d7cb1282539801f3fced860df715f80c4f0754",
+      "verified": true,
+      "status": "PASS"
+    },
+    "anvil_hit.ogg": {
+      "description": "Heavy falling anvil ground impact sound",
+      "category": "block_interaction",
+      "mojang_key": "minecraft/sounds/random/anvil_land.ogg",
+      "mojang_hash": "781d4bfc6ee0aff2a61b0d78f0da34610a28aa62",
+      "cdn_url": "https://resources.download.minecraft.net/78/781d4bfc6ee0aff2a61b0d78f0da34610a28aa62",
+      "filepath": "assets/minecraft/sfx/anvil_hit.ogg",
+      "size_bytes": 11646,
+      "sha256": "7696f2375d33a721531415338b593540cea50e694e89aff837b704f7acb93d1f",
+      "verified": true,
+      "status": "PASS"
+    },
+    "level_up.ogg": {
+      "description": "Player experience milestone level up chime",
+      "category": "player_reward",
+      "mojang_key": "minecraft/sounds/random/levelup.ogg",
+      "mojang_hash": "19034765ba8ba5389b35804ab213537ab5cf706f",
+      "cdn_url": "https://resources.download.minecraft.net/19/19034765ba8ba5389b35804ab213537ab5cf706f",
+      "filepath": "assets/minecraft/sfx/level_up.ogg",
+      "size_bytes": 16694,
+      "sha256": "6668fd66a20eacb458565f3e0944aca66613750ac28ef94fb028bc258476b251",
+      "verified": true,
+      "status": "PASS"
+    },
+    "item_pickup.ogg": {
+      "description": "Item pop collection into player inventory",
+      "category": "player_reward",
+      "mojang_key": "minecraft/sounds/random/pop.ogg",
+      "mojang_hash": "d6ae1c04d0a7376a33d1df12e1b8057cfbab6bc2",
+      "cdn_url": "https://resources.download.minecraft.net/d6/d6ae1c04d0a7376a33d1df12e1b8057cfbab6bc2",
+      "filepath": "assets/minecraft/sfx/item_pickup.ogg",
+      "size_bytes": 4487,
+      "sha256": "4ddf491e1b736a9711cd76590ba70b203136d7ea1d5134a42088e58daccf3951",
+      "verified": true,
+      "status": "PASS"
+    },
+    "water_splash.ogg": {
+      "description": "Water plunge / splash sound effect",
+      "category": "environment",
+      "filepath": "assets/minecraft/sfx/water_splash.ogg",
+      "size_bytes": 11123,
+      "sha256": "3d4e07983a31462cef9e192659c9038fd52b8968e3cbce93809d4a1515c0ba30",
+      "verified": true,
+      "status": "PASS"
+    },
+    "thunder_lightning.ogg": {
+      "description": "Loud rolling thunder / lightning strike sound",
+      "category": "environment",
+      "filepath": "assets/minecraft/sfx/thunder_lightning.ogg",
+      "size_bytes": 39387,
+      "sha256": "d407a7b11be826d5c3b08199861cf6a85a93707690f7878c84ec0bebe4db93ed",
+      "verified": true,
+      "status": "PASS"
+    },
+    "nether_portal.ogg": {
+      "description": "Nether Portal ambient hum and dimensional resonance",
+      "category": "ambient",
+      "filepath": "assets/minecraft/sfx/nether_portal.ogg",
+      "size_bytes": 45990,
+      "sha256": "cab476273992068550356ba489629a3b570c5cc9208d7a397f65a6afd212fdda",
+      "verified": true,
+      "status": "PASS"
+    },
+    "eating.ogg": {
+      "description": "Player chewing / eating golden apple food sound",
+      "category": "player",
+      "filepath": "assets/minecraft/sfx/eating.ogg",
+      "size_bytes": 6185,
+      "sha256": "b96b9b3586acc8e35fad92395648e03d612534a05f332eb59bfb3ed2ace4e87a",
+      "verified": true,
+      "status": "PASS"
+    },
+    "burp.ogg": {
+      "description": "Humorous post-eating burp cartoon sound",
+      "category": "player",
+      "filepath": "assets/minecraft/sfx/burp.ogg",
+      "size_bytes": 7014,
+      "sha256": "63dffc8af7d75b88738ff51e66dbe47212842a25b9d63304a566ee7b8c3e546c",
+      "verified": true,
+      "status": "PASS"
+    },
+    "button_click.ogg": {
+      "description": "Stone / wood button click activation",
+      "category": "block_interaction",
+      "filepath": "assets/minecraft/sfx/button_click.ogg",
+      "size_bytes": 5468,
+      "sha256": "9c5cecb187a4128f5d7a9f492854d2c1ba60413d413b3d5df36b9720d53a3b15",
+      "verified": true,
+      "status": "PASS"
+    },
+    "exp_orb.ogg": {
+      "description": "Experience orb chime pop pickup sound",
+      "category": "player_reward",
+      "filepath": "assets/minecraft/sfx/exp_orb.ogg",
+      "size_bytes": 7815,
+      "sha256": "706f615c548ca86b780611526ec9d785bba62e2c10580cf7ef738a0757f4c093",
+      "verified": true,
+      "status": "PASS"
+    }
+  }
+}

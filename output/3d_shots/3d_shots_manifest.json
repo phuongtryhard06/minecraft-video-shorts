@@ -1,0 +1,65 @@
+{
+  "success": true,
+  "elapsed_seconds": 909.72,
+  "shots_count": 4,
+  "total_duration": 37.0,
+  "total_size_bytes": 127454478,
+  "shots": [
+    {
+      "shot_index": 2,
+      "filename": "shot2_tension.mp4",
+      "path": "D:\\du_an\\minecraft-video-shorts\\output\\3d_shots\\shot2_tension.mp4",
+      "valid": true,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "1080:1920",
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": "30/1",
+      "duration": 9.0,
+      "size_bytes": 29302665
+    },
+    {
+      "shot_index": 3,
+      "filename": "shot3_pause.mp4",
+      "path": "D:\\du_an\\minecraft-video-shorts\\output\\3d_shots\\shot3_pause.mp4",
+      "valid": true,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "1080:1920",
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": "30/1",
+      "duration": 9.0,
+      "size_bytes": 36580485
+    },
+    {
+      "shot_index": 4,
+      "filename": "shot4_climax.mp4",
+      "path": "D:\\du_an\\minecraft-video-shorts\\output\\3d_shots\\shot4_climax.mp4",
+      "valid": true,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "1080:1920",
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": "30/1",
+      "duration": 9.0,
+      "size_bytes": 25918730
+    },
+    {
+      "shot_index": 5,
+      "filename": "shot5_cta.mp4",
+      "path": "D:\\du_an\\minecraft-video-shorts\\output\\3d_shots\\shot5_cta.mp4",
+      "valid": true,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "1080:1920",
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": "30/1",
+      "duration": 10.0,
+      "size_bytes": 35652598
+    }
+  ]
+}

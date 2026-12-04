@@ -1,0 +1,50 @@
+{
+  "steve": {
+    "width": 64,
+    "height": 64,
+    "size_bytes": 3108,
+    "sha256": "060a5bd016b3c9a1b9272e4929e30827a67be4ebb219017adbbc4a4d22ebd5b1"
+  },
+  "alex": {
+    "width": 64,
+    "height": 64,
+    "size_bytes": 1375,
+    "sha256": "46acd06e8483b176e8ea39fc12fe105eb3a2a4970f5100057e9d84d4b60bdfa7"
+  },
+  "aphmau": {
+    "width": 64,
+    "height": 64,
+    "size_bytes": 1430,
+    "sha256": "ddb9867071f7ab1e32d52c1e83f440a3370de6393caaaef35202923292e5e0f2"
+  },
+  "maizen_jj": {
+    "width": 64,
+    "height": 64,
+    "size_bytes": 1046,
+    "sha256": "436874117dc99b23953f36766a840ed508cabcd9ce53e691d79d5199e8ee8b48"
+  },
+  "batworld_cyber": {
+    "width": 64,
+    "height": 64,
+    "size_bytes": 2377,
+    "sha256": "cf075d77ddb3c97682a4cc1c5bb60e907f10713a2432d7578c51cb588f8eac82"
+  },
+  "dantdm": {
+    "width": 64,
+    "height": 64,
+    "size_bytes": 2197,
+    "sha256": "0c09d68551e3cabba5fc05421e824668d53d256f0b9834f0e3cc5e77e9935a9f"
+  },
+  "dream": {
+    "width": 64,
+    "height": 64,
+    "size_bytes": 558,
+    "sha256": "ca93f6fc40488f1877cda94a830b54e9f6f54ab58a5453bad5c947726dd1f473"
+  },
+  "technoblade": {
+    "width": 64,
+    "height": 64,
+    "size_bytes": 2574,
+    "sha256": "8c907a7f4f0c3a6c9c9b79348f7bf1993695b6d2eae2fab704a1a4d9b8288cbe"
+  }
+}

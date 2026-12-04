@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đạo Diễn Minecraft 3D Shorts — Studio Đa Tác Vụ</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/capcut.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <!-- Thanh tiêu đề -->
+    <header class="app-header">
+      <div class="brand-section">
+        <div class="brand-logo" aria-hidden="true">M</div>
+        <div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <h1 class="brand-title">MINECRAFT SHORTS 3D</h1>
+            <span class="brand-badge">v1.0.0-M4</span>
+          </div>
+          <p style="font-size: 11px; color: var(--text-muted); margin-top: 1px;">Hệ thống tự động sản xuất video dọc 3D đa nhân vật</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" id="btn-sync-telemetry" class="btn-glass" aria-label="Đồng bộ trạng thái hệ thống">Đồng Bộ Trạng Thái</button>
+        <button type="button" id="btn-run-pipeline" class="btn-primary" aria-label="Chạy quy trình 4 bước tự động">Chạy Quy Trình</button>
+      </div>
+    </header>
+
+    <!-- Thanh điều hướng 5 không gian làm việc -->
+    <nav class="workspace-nav" aria-label="Các mục làm việc">
+      <ul class="tab-list">
+        <li>
+          <button type="button" id="tab-nav-video" class="tab-btn active" data-tab="tab-video-studio" aria-label="Phòng Dựng Video">
+            Phòng Dựng Video
+          </button>
+        </li>
+        <li>
+          <button type="button" id="tab-nav-intelligence" class="tab-btn" data-tab="tab-channel-intelligence" aria-label="Phân Tích Kênh Mẫu">
+            Phân Tích Kênh (@hackkertop1vc)
+          </button>
+        </li>
+        <li>
+          <button type="button" id="tab-nav-cta" class="tab-btn" data-tab="tab-end-screen-cta" aria-label="Thiết Kế Nút Kêu Gọi Cuối Video">
+            Nút Kêu Gọi Cuối Video (CTA)
+          </button>
+        </li>
+        <li>
+          <button type="button" id="tab-nav-audio" class="tab-btn" data-tab="tab-audio-calibration" aria-label="Cấu Hình Giọng Đọc & Âm Thanh">
+            Giọng Đọc &amp; Âm Thanh
+          </button>
+        </li>
+        <li>
+          <button type="button" id="tab-nav-capcut" class="tab-btn" data-tab="tab-capcut-package" aria-label="Trình Dựng Timeline CapCut">Trình Dựng CapCut</button>
+        </li>
+        <li>
+          <button type="button" id="tab-nav-library" class="tab-btn" data-tab="tab-library" aria-label="Kho Video Đã Tạo">
+            Kho Video Đã Tạo <span class="badge-library-count" id="badge-library-count">0</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Không gian làm việc chính -->
+    <main class="main-workspace">
+      <!-- Tab 1: Phòng Dựng Video -->
+      <section id="tab-video-studio" class="tab-panel active" aria-labelledby="tab-nav-video">
+        <div class="studio-grid">
+          <!-- Cột trái: Kịch bản & Thông số dựng -->
+          <div class="studio-controls">
+            <section class="glass-card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Nhập Prompt &amp; Kịch Bản Tạo Video Shorts</h2>
+                  <p class="card-subtitle">Nhập cốt truyện, prompt hoặc lời thoại nhân vật để tự động tạo video Minecraft dọc 9:16</p>
+                </div>
+                <span class="pill-tag" id="prompt-char-count">112 / 2000</span>
+              </div>
+
+              <div class="form-group">
+                <label for="input-story-prompt" class="form-label">Nội Dung Prompt Tạo Video Shorts</label>
+                <textarea id="input-story-prompt" class="input-glass" maxlength="2000" rows="6" placeholder="Nhập ý tưởng, prompt mô tả hoặc kịch bản video Shorts vào đây (ví dụ: Steve và Alex vượt ngục, đào kho báu kim cương, đấm vỡ bức tường ma thuật...)...">[Steve]: Chúng mày đã sẵn sàng chưa? Đầu tiên để tao nhé! Vỡ ra nào!
+[Steve]: Cái tiếp theo cho ta! Chúng mày thấy... Ôi mẹ ơi!
+[Alex]: Cười chết ta rồi trời ơi! Lần này để ta thể hiện nhé!
+[Alex]: Cú đấm sấm sét! Tiếp đi nào! Mình đỉnh quá!
+[Steve]: Ghê vậy sao? Chả là gì so với ta cả! Cút ra cho ta!
+[Herobrine]: Cuối cùng cũng đến tôi! Xem tôi đây! Vỡ ra nào!
+[Narrator]: Khoan đã các bạn! Để giúp Herobrine đánh vỡ tảng đá, hãy nhấn Like, Đăng ký và bình luận số 6 nhé!
+[Herobrine]: Đáng ghét! Mày dám đè ông sao? Tao sẽ đập hết chúng mày!</textarea>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;" class="form-group">
+                <div>
+                  <label for="select-pacing" class="form-label">Nhịp Độ Cắt Cảnh</label>
+                  <select id="select-pacing" class="input-glass">
+                    <option value="1.2s">Siêu Nhanh Gắt (cắt mỗi 1.2 giây)</option>
+                    <option value="1.6s" selected>Chuẩn Giữ Chân (@hackkertop1vc · 1.6 giây)</option>
+                    <option value="2.0s">Kể Chuyện Mượt (cắt mỗi 2.0 giây)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="select-voice-set" class="form-label">Bộ Giọng Lồng Tiếng</label>
+                  <select id="select-voice-set" class="input-glass">
+                    <option value="vi_dramatic_hackker" selected>Tiếng Việt Kịch Tính (@hackkertop1vc)</option>
+                    <option value="en_charismatic_trending">Tiếng Anh Sôi Động (Camman18)</option>
+                    <option value="en_comedic_rivalry">Tiếng Anh Hài Đối Đáp</option>
+                  </select>
+                  <input type="hidden" id="select-voice" value="vi-VN-NamMinhNeural">
+                </div>
+              </div>
+
+              <!-- Tùy chọn Bối cảnh, Thời tiết & Độ dài -->
+              <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 14px;" class="form-group">
+                <div>
+                  <label for="select-environment" class="form-label">Bối Cảnh / Biome</label>
+                  <select id="select-environment" class="input-glass" style="font-size: 12px;">
+                    <option value="nether_portal_arena" selected>🏜 Đấu Trường Cổng Địa Ngục</option>
+                    <option value="deepslate_diamond_cave">💎 Hang Sâu Kim Cương</option>
+                    <option value="oak_forest_treehouse">🌲 Rừng Sồi & Căn Cứ Cây</option>
+                    <option value="nether_fortress_lava">🔥 Pháo Đài Dung Nham</option>
+                    <option value="skyblock_void">☁️ Đảo Bay Sinh Tồn</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="select-weather" class="form-label">Thời Tiết & Ánh Sáng</label>
+                  <select id="select-weather" class="input-glass" style="font-size: 12px;">
+                    <option value="noon_sun" selected>☀️ Ban Ngày Nắng Ấm</option>
+                    <option value="sunset_twilight">🌅 Hoàng Hôn Đỏ Rực</option>
+                    <option value="midnight_moon">🌙 Đêm Trăng Ma Mị</option>
+                    <option value="thunderstorm">⛈️ Mưa Bão Sấm Sét</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="select-target-duration" class="form-label">Độ Dài Mục Tiêu</label>
+                  <select id="select-target-duration" class="input-glass" style="font-size: 12px;">
+                    <option value="15s">⚡ 15 Giây (Giữ chân 120%)</option>
+                    <option value="30s">🎬 30 Giây (Chuẩn Shorts)</option>
+                    <option value="45s" selected>🏆 45 Giây (Kịch tính đầy đủ)</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Tùy chọn Bộ Sinh Video AI (Provider Selector & Batch Generator) -->
+              <div style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(163, 113, 247, 0.3); border-radius: 8px; padding: 10px 14px; margin-bottom: 14px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                  <label for="select-provider" class="form-label" style="margin: 0; font-size: 13px; font-weight: 600; color: #fff; display: flex; align-items: center; gap: 6px;">
+                    <span>🤖 Bộ Sinh Video AI (Provider Adapter)</span>
+                  </label>
+                  <span id="provider-badge" class="pill-tag" style="background: rgba(63, 185, 80, 0.15); color: #3fb950; font-size: 11px; border: 1px solid rgba(63, 185, 80, 0.3);">Sẵn sàng (Offline)</span>
+                </div>
+                <div style="display: flex; gap: 8px; align-items: center;">
+                  <select id="select-provider" class="input-glass" style="flex: 2; font-size: 12px;">
+                    <option value="mock" selected>Mock Video Provider (Offline - Tức thì)</option>
+                    <option value="kling">Kling AI Video (Cloud API 9:16)</option>
+                    <option value="blender_3d">Blender 3D Engine (GPU EEVEE Next)</option>
+                  </select>
+                  <button type="button" id="btn-generate-ai-shots" class="btn-glass" style="flex: 1.2; color: #a371f7; border-color: rgba(163, 113, 247, 0.5); font-weight: 600; font-size: 12px; white-space: nowrap;" aria-label="Tạo Batch Shots AI">
+                    ⚡ Tạo Batch Shots AI
+                  </button>
+                </div>
+              </div>
+
+              <!-- Tùy chọn Chế Độ Render 3D Blender Mới vs Ghép Nhanh -->
+              <div style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(88, 166, 255, 0.25); border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <label class="switch-container" style="position: relative; display: inline-block; width: 44px; height: 24px; margin: 0; cursor: pointer; flex-shrink: 0;">
+                    <input type="checkbox" id="checkbox-render-3d" style="opacity: 0; width: 0; height: 0;">
+                    <span class="switch-slider" style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(255, 255, 255, 0.2); transition: .3s; border-radius: 24px;"></span>
+                  </label>
+                  <div>
+                    <div style="font-size: 13px; font-weight: 600; color: #fff; display: flex; align-items: center; gap: 6px;">
+                      <span>🎬 Render 3D Blender Mới Toanh</span>
+                      <span class="pill-tag" style="background: rgba(0, 229, 255, 0.15); color: #00e5ff; font-size: 10px; padding: 2px 6px;">GPU EEVEE Next</span>
+                    </div>
+                    <div style="font-size: 11px; color: #8b949e;">Mô phỏng hình ảnh 3D mới theo bối cảnh (~2.5 phút). Tắt để Ghép Nhanh (~50s).</div>
+                  </div>
+                </div>
+                <span id="mode-badge" style="font-size: 11px; font-weight: 600; color: #3fb950; background: rgba(63, 185, 80, 0.15); border: 1px solid rgba(63, 185, 80, 0.3); padding: 4px 8px; border-radius: 6px; white-space: nowrap;">⚡ Ghép Nhanh (~50s)</span>
+              </div>
+
+              <div style="display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap;">
+                <button type="button" id="btn-suggest-ideas" class="btn-glass" style="flex: 1.2; color: #58a6ff; border-color: rgba(88, 166, 255, 0.4);" aria-label="Gợi Ý 10 Ý Tưởng AI">✨ Gợi Ý Ý Tưởng AI</button>
+                <button type="button" id="btn-draft-prompt" class="btn-glass" style="flex: 1;" aria-label="Tự Động Soạn Lời Thoại">Soạn Lời Thoại</button>
+                <button type="button" id="btn-audition-voice" class="btn-glass" style="flex: 1;" aria-label="Nghe Thử Giọng Đọc">Nghe Thử Giọng</button>
+                <button type="button" id="btn-render-video" class="btn-primary" style="flex: 1.5;" aria-label="Tạo Video Shorts 9:16">🎬 Tạo Video Shorts 9:16</button>
+              </div>
+
+              <!-- Thanh tiến trình kết xuất video trực tiếp -->
+              <div id="render-progress-section" style="display: none; margin-top: 12px; padding: 12px 14px; background: rgba(0, 229, 255, 0.06); border: 1px solid rgba(0, 229, 255, 0.28); border-radius: 8px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+                  <span id="render-progress-status" style="font-size: 12px; font-weight: 600; color: #00e5ff; display: flex; align-items: center; gap: 6px;">
+                    <span class="spinner-icon" style="display:inline-block; animation: spin 1s linear infinite;">⏳</span>
+                    <span id="render-status-text">Đang khởi tạo tiến trình dựng video…</span>
+                  </span>
+                  <span id="render-progress-timer" style="font-size: 11px; font-family: var(--font-mono); color: #fff;">00:00</span>
+                </div>
+                <div style="width: 100%; height: 8px; background: rgba(255, 255, 255, 0.1); border-radius: 9999px; overflow: hidden; position: relative;">
+                  <div id="render-progress-bar" style="width: 5%; height: 100%; background: linear-gradient(90deg, #00e5ff, #58a6ff); border-radius: 9999px; transition: width 0.4s ease;"></div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 6px; font-size: 11px; color: var(--text-muted);">
+                  <span id="render-phase-hint">Quy trình: Voice TTS ➔ Audio EBU R128 ➔ FFmpeg 3D</span>
+                  <span id="render-progress-percent" style="font-weight: 600; color: #58a6ff;">5%</span>
+                </div>
+              </div>
+
+              <div id="voice-preview-container" class="form-group" style="margin-top: 10px; padding: 10px; border-radius: 8px; background: rgba(22, 27, 34, 0.6); border: 1px solid rgba(255,255,255,0.08);">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+                  <span style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: var(--accent-cyan);" id="audition-label">Nghe Thử Giọng Đa Nhân Vật</span>
+                  <span id="audition-characters" style="font-size: 11px; color: var(--text-muted);">Steve (Chính) &bull; Herobrine (Phản Diện)</span>
+                </div>
+                <audio id="audio-preview-player" controls preload="none" style="width: 100%; height: 32px; border-radius: 4px;" aria-label="Trình phát nghe thử giọng"></audio>
+              </div>
+            </section>
+
+            <!-- Nhật ký xử lý trực tiếp -->
+            <section class="glass-card">
+              <div class="card-header">
+                <h3 class="card-title">Nhật Ký Tiến Trình Trực Tiếp</h3>
+                <span style="font-size: 11px; font-family: var(--font-mono); color: var(--status-success);">SẴN SÀNG</span>
+              </div>
+              <div class="terminal-window" id="terminal-console">
+                <div class="terminal-line"><span class="terminal-time">[00:00.01]</span><span class="terminal-msg accent">Khởi tạo máy chủ: Node.js HTTP Server v1.0.0</span></div>
+                <div class="terminal-line"><span class="terminal-time">[00:00.02]</span><span class="terminal-msg">Đã kết nối tác vụ: Soạn Kịch Bản, Dựng 3D Blender, Lồng Tiếng Edge-TTS, Ghép FFmpeg</span></div>
+                <div class="terminal-line"><span class="terminal-time">[00:00.05]</span><span class="terminal-msg success">Giao diện tiếng Việt hoàn chỉnh đã sẵn sàng hoạt động.</span></div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Cột phải: Xem trước video 9:16 -->
+          <div class="player-wrapper">
+            <section class="glass-card" style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+              <div class="card-header" style="width: 100%;">
+                <div>
+                  <h3 class="card-title">Xem Trước Video Dọc 9:16</h3>
+                  <p class="card-subtitle">Chuẩn YouTube Shorts / TikTok (1080x1920 @ 30fps)</p>
+                </div>
+                <span class="brand-badge">Âm lượng -14 LUFS</span>
+              </div>
+
+              <div class="video-container aspect-9-16" style="aspect-ratio: 9 / 16; max-width: 360px;">
+                <span class="player-overlay-tag">1080 x 1920</span>
+                <video id="player-preview" controls playsinline preload="metadata" src="output/master_3d_minecraft_9_16.mp4"></video>
+              </div>
+
+              <div style="margin-top: 16px; display: flex; gap: 8px; width: 100%; max-width: 360px;">
+                <button type="button" id="btn-player-play" class="btn-glass" style="flex: 1;" aria-label="Phát hoặc Tạm dừng video xem trước">Phát / Tạm Dừng</button>
+                <button type="button" id="btn-player-reload" class="btn-glass" style="flex: 1;" aria-label="Tải lại video mới xuất">Tải Lại</button>
+                <button type="button" id="btn-capture-thumbnail" class="btn-glass" style="flex: 1.2; color: #58a6ff; border-color: rgba(88, 166, 255, 0.35);" title="Chụp ảnh khung hình hiện tại trên video làm thumbnail Shorts">📸 Chụp Thumbnail</button>
+              </div>
+
+              <!-- Danh sách video đã tạo gần đây -->
+              <div style="width: 100%; max-width: 360px; margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 16px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                  <div>
+                    <h4 style="font-size: 14px; font-weight: 600; color: #fff; margin: 0;">Video Đã Tạo Gần Đây</h4>
+                    <span style="font-size: 11px; color: var(--text-muted);">Nhấn để phát lại hoặc tải về</span>
+                  </div>
+                  <button type="button" id="btn-open-library-tab" class="btn-glass" style="font-size: 11px; padding: 4px 8px;" aria-label="Mở tab kho video">Xem Tất Cả ➔</button>
+                </div>
+                <div id="recent-videos-list" class="recent-videos-scroll">
+                  <!-- Rendered dynamically by app.js -->
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 2: Phân tích kênh mẫu (@hackkertop1vc) -->
+      <section id="tab-channel-intelligence" class="tab-panel" aria-labelledby="tab-nav-intelligence">
+        <section class="glass-card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Phân Tích Kênh Mẫu: @hackkertop1vc (Miuuu Shorts)</h2>
+              <p class="card-subtitle">16 video Minecraft Shorts tiêu biểu đã bóc tách nhịp cắt cảnh, góc máy và kịch bản giữ chân</p>
+            </div>
+            <button type="button" id="btn-refresh-shorts" class="btn-glass" aria-label="Làm mới dữ liệu kênh mẫu">Làm Mới Dữ Liệu</button>
+          </div>
+
+          <div class="shorts-grid" id="shorts-container">
+            <!-- 16 thẻ được app.js nạp tự động -->
+          </div>
+        </section>
+      </section>
+
+      <!-- Tab 3: Thiết kế nút kêu gọi cuối video (CTA) -->
+      <section id="tab-end-screen-cta" class="tab-panel" aria-labelledby="tab-nav-cta">
+        <section class="glass-card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Thiết Kế Lớp Phủ Kêu Gọi Cuối Video (CTA)</h2>
+              <p class="card-subtitle">Hiệu ứng găng tay trắng bấm Thích &amp; Đăng ký đồng bộ song ngữ ở 3.5 giây cuối</p>
+            </div>
+            <div style="display: flex; gap: 8px;">
+              <button type="button" id="btn-cta-lang-vi" class="btn-primary" aria-label="Chuyển ngôn ngữ CTA sang Tiếng Việt">Tiếng Việt (VI)</button>
+              <button type="button" id="btn-cta-lang-en" class="btn-glass" aria-label="Chuyển ngôn ngữ CTA sang Tiếng Anh">Tiếng Anh (EN)</button>
+            </div>
+          </div>
+
+          <div class="cta-stage-container" id="cta-stage">
+            <div class="cta-overlay-preview" id="cta-overlay-box">
+              <button type="button" id="cta-preview-like" class="cta-like-btn" aria-label="Xem trước nút Thích">
+                <span aria-hidden="true">&#128077;</span>
+                <span id="cta-label-like">Thích</span>
+              </button>
+              <button type="button" id="cta-preview-sub" class="cta-sub-pill" aria-label="Xem trước nút Đăng ký">
+                <span id="cta-label-sub">Đăng ký</span>
+              </button>
+              <div class="cartoon-glove" id="glove-pointer" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="#ffffff" stroke="#090d13" stroke-width="1.5">
+                  <path d="M10 2v10a2 2 0 0 0 4 0V5a1 1 0 0 1 2 0v7a2 2 0 0 0 4 0V9a1 1 0 0 1 2 0v8a7 7 0 0 1-14 0V2a1 1 0 0 1 2 0z"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 16px; display: flex; justify-content: center; gap: 12px;">
+            <button type="button" id="btn-trigger-cta-anim" class="btn-primary" aria-label="Chạy thử hiệu ứng bàn tay bấm">Xem Thử Hiệu Ứng Bấm</button>
+            <button type="button" id="btn-export-cta" class="btn-glass" aria-label="Xuất file lớp phủ CTA MOV và WEBM">Xuất File Lớp Phủ CTA</button>
+            <a id="cta-export-link" class="btn-glass cta-export-link" hidden download> Tải file CTA vừa xuất </a>
+          </div>
+        </section>
+      </section>
+
+      <!-- Tab 4: Cấu hình giọng đọc & âm thanh -->
+      <section id="tab-audio-calibration" class="tab-panel" aria-labelledby="tab-nav-audio">
+        <div class="studio-grid">
+          <!-- Cấu hình giọng đọc -->
+          <section class="glass-card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Cân Chỉnh Giọng Đọc Đa Nhân Vật</h2>
+                <p class="card-subtitle">Các bộ giọng tối ưu sẵn cho Minecraft Shorts Tiếng Việt &amp; Tiếng Anh</p>
+              </div>
+              <span class="pill-tag">48kHz Chất Lượng Cao</span>
+            </div>
+
+            <div class="form-group">
+              <label for="select-voice-set-tab4" class="form-label">Bộ Giọng Đang Chọn</label>
+              <select id="select-voice-set-tab4" class="input-glass">
+                <option value="vi_dramatic_hackker" selected>Tiếng Việt Kịch Tính (@hackkertop1vc)</option>
+                <option value="en_charismatic_trending">Tiếng Anh Sôi Động (Camman18 / Aphmau)</option>
+                <option value="en_comedic_rivalry">Tiếng Anh Hài Hước Đối Kháng</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="slider-voice-pitch" class="form-label">Độ Trầm / Bổng Giọng Nói</label>
+              <div class="slider-container">
+                <input type="range" id="slider-voice-pitch" min="-20" max="20" value="0">
+                <span class="slider-val" id="val-voice-pitch">+0Hz</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="slider-voice-rate" class="form-label">Tốc Độ Đọc Thoại</label>
+              <div class="slider-container">
+                <input type="range" id="slider-voice-rate" min="-25" max="35" value="0">
+                <span class="slider-val" id="val-voice-rate">+0%</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="slider-bgm-duck" class="form-label">Giảm Nhạc Nền Khi Thoại</label>
+              <div class="slider-container">
+                <input type="range" id="slider-bgm-duck" min="0" max="100" value="75">
+                <span class="slider-val" id="val-bgm-duck">-18dB</span>
+              </div>
+            </div>
+
+            <div style="margin-top: 14px;">
+              <button type="button" id="btn-test-voice" class="btn-primary" style="width: 100%;" aria-label="Tổng hợp và nghe thử bộ giọng">Nghe Thử Bộ Giọng (Trình Phát)</button>
+            </div>
+
+            <div style="margin-top: 10px;">
+              <audio id="audio-tab4-player" controls preload="none" style="width: 100%; height: 32px; border-radius: 4px;" aria-label="Trình phát bộ giọng đọc"></audio>
+            </div>
+          </section>
+
+          <!-- Bảng hiệu ứng âm thanh -->
+          <section class="glass-card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Bảng Hiệu Ứng Âm Thanh Minecraft</h3>
+                <p class="card-subtitle">Phát thử âm thanh Minecraft thật từ thư viện OGG</p>
+              </div>
+              <span class="pill-tag">Độ Trễ Thấp</span>
+            </div>
+
+            <div class="sfx-soundboard">
+              <button type="button" class="sfx-btn" data-sfx="stone" aria-label="Phát tiếng đào khối đá" aria-pressed="false">⛏️ Đào Khối Đá</button>
+              <button type="button" class="sfx-btn" data-sfx="creeper" aria-label="Phát tiếng Creeper xì cầu chì" aria-pressed="false">🧨 Creeper Xì Chì</button>
+              <button type="button" class="sfx-btn" data-sfx="explosion" aria-label="Phát tiếng nổ TNT" aria-pressed="false">💥 Nổ TNT Lớn</button>
+              <button type="button" class="sfx-btn" data-sfx="anvil" aria-label="Phát tiếng đe sắt rơi" aria-pressed="false">🔨 Đe Sắt Rơi</button>
+              <button type="button" class="sfx-btn" data-sfx="anvil_use" aria-label="Phát tiếng rèn đồ" aria-pressed="false">⚒️ Rèn Vũ Khí</button>
+              <button type="button" class="sfx-btn" data-sfx="diamond" aria-label="Phát tiếng nhặt kim cương" aria-pressed="false">💎 Nhặt Kim Cương</button>
+              <button type="button" class="sfx-btn" data-sfx="orb" aria-label="Phát tiếng hạt kinh nghiệm" aria-pressed="false">✨ Hạt Kinh Nghiệm</button>
+              <button type="button" class="sfx-btn" data-sfx="levelup" aria-label="Phát tiếng lên cấp" aria-pressed="false">⭐ Thăng Cấp (Level Up)</button>
+              <button type="button" class="sfx-btn" data-sfx="splash" aria-label="Phát tiếng nhảy xuống nước" aria-pressed="false">🌊 Nhảy Xuống Nước</button>
+              <button type="button" class="sfx-btn" data-sfx="thunder" aria-label="Phát tiếng sấm sét" aria-pressed="false">⚡ Sấm Sét Địa Ngục</button>
+              <button type="button" class="sfx-btn" data-sfx="portal" aria-label="Phát tiếng cổng địa ngục" aria-pressed="false">🌀 Cổng Địa Ngục</button>
+              <button type="button" class="sfx-btn" data-sfx="chest" aria-label="Phát tiếng mở rương báu" aria-pressed="false">📦 Mở Rương Báu</button>
+              <button type="button" class="sfx-btn" data-sfx="door" aria-label="Phát tiếng mở cửa gỗ" aria-pressed="false">🚪 Mở Cửa Gỗ</button>
+              <button type="button" class="sfx-btn" data-sfx="button" aria-label="Phát tiếng bấm nút" aria-pressed="false">🔘 Bấm Nút Đá</button>
+              <button type="button" class="sfx-btn" data-sfx="step_grass" aria-label="Phát tiếng chạy trên cỏ" aria-pressed="false">🌿 Bước Chân Cỏ</button>
+              <button type="button" class="sfx-btn" data-sfx="step_stone" aria-label="Phát tiếng chạy trên đá" aria-pressed="false">🧱 Bước Chân Đá</button>
+              <button type="button" class="sfx-btn" data-sfx="skeleton" aria-label="Phát tiếng bắn cung" aria-pressed="false">🏹 Bắn Cung Tên</button>
+              <button type="button" class="sfx-btn" data-sfx="zombie" aria-label="Phát tiếng thây ma" aria-pressed="false">🧟 Thây Ma Gầm Gừ</button>
+              <button type="button" class="sfx-btn" data-sfx="villager" aria-label="Phát tiếng dân làng" aria-pressed="false">👨‍🌾 Dân Làng "Hừmm"</button>
+              <button type="button" class="sfx-btn" data-sfx="cat" aria-label="Phát tiếng mèo kêu" aria-pressed="false">🐱 Mèo Kêu Rừ Rừ</button>
+              <button type="button" class="sfx-btn" data-sfx="eating" aria-label="Phát tiếng ăn uống" aria-pressed="false">🍎 Ăn Táo Vàng</button>
+              <button type="button" class="sfx-btn" data-sfx="burp" aria-label="Phát tiếng ợ hơi" aria-pressed="false">💨 Ợ Hơi Hài Hước</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="tab-capcut-package" class="tab-panel" aria-labelledby="tab-nav-capcut">
+        <div class="glass-card capcut-editor">
+          <div class="capcut-topbar">
+            <div class="capcut-brand"><span class="capcut-mark">▶</span><div><h2 class="card-title">Trình Dựng Video CapCut</h2><p class="card-subtitle">Sắp xếp cảnh quay 3D Minecraft, ảnh, lời thoại và âm thanh trước khi xuất hoặc đưa vào CapCut.</p></div></div>
+            <div class="capcut-project-controls"><input id="capcut-project-name" class="input-glass" maxlength="80" value="Minecraft Short" aria-label="Tên dự án"><span id="capcut-save-status" class="capcut-save-status">Đã lưu</span><span id="capcut-provider-indicator" class="pill-tag" style="background: rgba(163, 113, 247, 0.15); color: #a371f7; border: 1px solid rgba(163, 113, 247, 0.3); font-size: 11px;">Provider: Mock</span><button id="capcut-btn-generate-shots" class="btn-glass" type="button" title="Tạo lại Batch Shots AI">⚡ Batch Shots</button><div class="capcut-voice-bar"><select id="capcut-voice-select" class="input-glass" aria-label="Chọn bộ giọng"><option value="vi_dramatic_hackker">VI · Kịch tính</option><option value="en_charismatic_trending">EN · Xu hướng</option><option value="en_comedic_rivalry">EN · Hài đối đáp</option></select><button id="capcut-voice-preview" class="btn-glass" type="button">▶ Nghe thử</button><audio id="capcut-voice-audio" preload="none"></audio></div><button id="capcut-export-csv" class="btn-glass" type="button">Xuất danh sách cảnh</button><button id="capcut-export-json" class="btn-glass" type="button">Xuất dự án</button><button id="capcut-export-3d" class="btn-primary capcut-export-3d" type="button">Xuất Video 3D</button></div>
+          </div>
+          <div id="capcut-export-progress" class="capcut-export-progress" hidden><span id="capcut-export-message">Đang chuẩn bị kết xuất…</span><progress></progress><a id="capcut-export-link" href="#" target="_blank" rel="noopener" hidden>Mở video hoàn chỉnh</a></div>
+          <div class="capcut-workbench">
+            <aside class="capcut-media-panel">
+              <div class="capcut-panel-heading"><div><h3>Kho Tài Nguyên</h3><p>Thêm tệp vào cảnh đang chọn</p></div><button id="capcut-add-scene" class="btn-glass" type="button">＋ Thêm cảnh</button></div>
+              <label class="capcut-scene-picker">Cảnh<select id="capcut-scene-select" class="input-glass"></select><input id="capcut-scene-title" class="input-glass" maxlength="80" aria-label="Tên cảnh" placeholder="Tên cảnh"><button id="capcut-remove-scene" class="capcut-remove-scene" type="button">Xóa cảnh</button></label>
+              <div class="capcut-media-import">
+                <label class="capcut-import-btn">＋ Video<input type="file" data-upload-kind="video" accept=".mp4,.mov,.webm,.m4v,video/*" multiple></label>
+                <label class="capcut-import-btn">＋ Ảnh<input type="file" data-upload-kind="image" accept=".png,.jpg,.jpeg,.webp,.gif,image/*" multiple></label>
+                <label class="capcut-import-btn">＋ Âm thanh<input type="file" data-upload-kind="audio" accept=".mp3,.wav,.m4a,.aac,.ogg,audio/*" multiple></label>
+                <button id="capcut-add-text" class="capcut-import-btn" type="button">＋ Chữ / Phụ đề</button>
+              </div>
+              <div id="capcut-media-bin" class="capcut-media-bin"></div>
+            </aside>
+            <section class="capcut-preview-panel">
+              <div class="capcut-panel-heading"><div><h3>Màn Hình Xem Trước</h3><p id="capcut-preview-label">Kéo tài nguyên vào dòng thời gian để xem trước</p></div><span id="capcut-preview-time" class="capcut-timecode">00:00 / 00:30</span></div>
+              <div class="capcut-monitor"><video id="capcut-preview-video" playsinline preload="metadata" muted></video><video id="capcut-preview-overlay-video" class="capcut-preview-overlay-video" playsinline preload="metadata" muted></video><img id="capcut-preview-image" alt="Xem trước tài nguyên"><div id="capcut-preview-text" class="capcut-preview-text"></div><div id="capcut-preview-empty" class="capcut-preview-empty"><span>▶</span><strong>Xem Trước</strong><small>Đặt kim thời gian vào đoạn bất kỳ để xem</small></div></div>
+              <div class="capcut-transport"><button id="capcut-play" type="button" class="btn-primary" aria-label="Phát xem trước">▶ Phát</button><button id="capcut-stop" type="button" class="btn-glass">■ Dừng</button><label>Thu phóng dòng thời gian <input id="capcut-zoom" type="range" min="18" max="72" value="36"></label></div>
+            </section>
+          </div>
+          <section class="capcut-timeline-panel">
+            <div class="capcut-timeline-toolbar"><div><h3>Dòng Thời Gian (Timeline)</h3><p id="capcut-summary">0 cảnh · 0 tài nguyên · 0 đoạn</p></div><div class="capcut-clip-tools"><span id="capcut-selection-label">Chưa chọn đoạn nào</span><button id="capcut-split" class="btn-glass" type="button" disabled>✂ Cắt đôi</button><button id="capcut-trim-in" class="btn-glass" type="button" disabled>Cắt đầu −0.5s</button><button id="capcut-trim-out" class="btn-glass" type="button" disabled>Cắt cuối −0.5s</button><button id="capcut-delete-clip" class="btn-danger" type="button" disabled>Xóa đoạn</button></div></div>
+            <div id="capcut-timeline-scroll" class="capcut-timeline-scroll"><div id="capcut-timeline" class="capcut-timeline"></div></div>
+            <div class="capcut-hint">Kéo tài nguyên từ thư viện vào rãnh · Kéo đoạn để đổi vị trí hoặc chuyển rãnh · Nhấp thước thời gian để tua · Cắt đoạn tại kim thời gian</div>
+          </section>
+          <div class="capcut-footer-note">Dự án tự động lưu tại <code>output/capcut_projects</code>. Xuất JSON/CSV để giữ cấu trúc dựng; thư mục <code>media</code> chứa tệp nguồn để đưa vào CapCut hoàn thiện hiệu ứng/phụ đề.</div>
+        </div>
+      </section>
+
+      <!-- Tab 6: Kho Video Đã Tạo (Generated Videos Library) -->
+      <section id="tab-library" class="tab-panel" aria-labelledby="tab-nav-library">
+        <section class="glass-card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Kho Video Đã Tạo (Generated Shorts)</h2>
+              <p class="card-subtitle">Lưu trữ tất cả video Shorts 9:16 đã kết xuất — Xem lại, tải về hoặc nạp lại kịch bản</p>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+              <input type="text" id="input-search-library" class="input-glass" placeholder="🔍 Tìm video / prompt..." style="max-width: 200px; font-size: 12px; padding: 5px 10px;" aria-label="Tìm kiếm video đã tạo">
+              <span class="pill-tag" id="library-count-tag">0 video</span>
+              <button type="button" id="btn-refresh-library" class="btn-glass" aria-label="Làm mới kho video">Làm Mới</button>
+            </div>
+          </div>
+
+          <div class="library-grid" id="library-grid-container">
+            <!-- Dynamic cards rendered by app.js -->
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- Thông báo nổi -->
+    <div id="notification-banner" class="notification-banner" role="status" aria-live="polite">
+      <span id="notification-text"></span>
+    </div>
+
+    <!-- Modal 10 Ý Tưởng Kịch Bản Shorts AI -->
+    <div id="modal-ideas" class="modal-backdrop" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="modal-ideas-title">
+      <div class="modal-card">
+        <div class="modal-header">
+          <div>
+            <h3 id="modal-ideas-title" style="margin: 0; font-size: 18px; color: #fff;">✨ Gợi Ý 10 Ý Tưởng Kịch Bản Shorts Triệu View</h3>
+            <p style="margin: 4px 0 0 0; font-size: 12px; color: var(--text-muted);">Chọn 1 ý tưởng để tự động nạp kịch bản thoại, bối cảnh và thời lượng tối ưu</p>
+          </div>
+          <button type="button" id="btn-close-modal-ideas" class="btn-glass" style="padding: 4px 10px; font-size: 16px;" aria-label="Đóng cửa sổ">✕</button>
+        </div>
+        <div class="modal-body" id="ideas-list-container">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="/app.js"></script>
+  <script src="/capcut.js"></script>
+</body>
+</html>

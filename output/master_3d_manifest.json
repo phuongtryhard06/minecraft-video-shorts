@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "master_video_path": "D:\\du_an\\minecraft-video-shorts\\output\\master_3d_minecraft_9_16.mp4",
+  "duration": 44.0,
+  "width": 1080,
+  "height": 1920,
+  "aspect": "1080:1920",
+  "codec": "h264",
+  "fps": "30/1",
+  "has_audio": true,
+  "audio_codec": "aac",
+  "size_bytes": 134012634,
+  "voice_set": "vi_dramatic_hackker",
+  "elapsed_seconds": 17.48,
+  "loudness": {
+    "input_i": -13.67,
+    "input_tp": 0.03,
+    "output_i": -13.75,
+    "output_tp": -1.5
+  }
+}

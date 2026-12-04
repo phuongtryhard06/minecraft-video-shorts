@@ -6,9 +6,9 @@ Transform the repository homepage from a compact technical README into a creator
 
 ## Audience and positioning
 
-The primary audience is creators producing visual explainers, motivational shorts, educational videos, and social content for YouTube Shorts, TikTok, Instagram Reels, and YouTube. The page positions Stickman Video Director as a reusable Codex Skill that turns source copy into a confirmed one-minute English narration plan and six rich Gemini Omni Flash production prompts.
+The primary audience is creators producing visual explainers, motivational shorts, educational videos, and social content for YouTube Shorts, TikTok, Instagram Reels, and YouTube. The page positions minecraft Video Director as a reusable Codex Skill that turns source copy into a confirmed one-minute English narration plan and six rich Gemini Omni Flash production prompts.
 
-Marketing copy must be energetic and specific without inventing popularity statistics, performance guarantees, or unsupported model capabilities. It may describe the stick-figure format as well suited to fast, high-contrast social storytelling, but must not claim that the Skill guarantees views, engagement, or virality.
+Marketing copy must be energetic and specific without inventing popularity statistics, performance guarantees, or unsupported model capabilities. It may describe the voxel character format as well suited to fast, high-contrast social storytelling, but must not claim that the Skill guarantees views, engagement, or virality.
 
 ## Information architecture
 
@@ -51,7 +51,7 @@ All README files reference the same two assets. HTML comments mark each demo blo
 The README may highlight these verified capabilities:
 
 - Accepts copy, notes, articles, or topics as source material.
-- Requires users to choose `16:9`, `9:16`, or `1:1` and a light or dark stick-figure theme.
+- Requires users to choose `16:9`, `9:16`, or `1:1` and a light or dark voxel character theme.
 - Can strengthen the source into a strong hook, progressive explanation, and closing callback while preserving its central meaning.
 - Produces approximately 130–150 words of English narration for about one minute.
 - Produces a six-scene director's proposal for confirmation before model prompts.
@@ -79,7 +79,7 @@ The page should feel energetic, modern, and creator-friendly while remaining rea
 
 The homepage style gallery always uses two equal-width columns in every language. Add new styles in pairs of cells, not in a full-width or centered `colspan` row. If the number of published style cards is odd, place the last style on the left and a localized **Coming Soon…** placeholder on the right, linked to the next Director style teaser. If the number is even, use both cells for styles and omit the placeholder. The placeholder does not count as a style or visual option.
 
-Current example: seven published style cards, ending with A6 Amber Noir on the left and an A7 Coming Soon placeholder on the right. All nine README files (default English plus eight language versions) must keep the same gallery structure, media order and style counts. Operational model and setup guidance belongs in the Skill interaction, not in an extra A6 README workflow paragraph.
+Current example: seven published style cards, ending with A6 legacy noir on the left and an A7 Coming Soon placeholder on the right. All nine README files (default English plus eight language versions) must keep the same gallery structure, media order and style counts. Operational model and setup guidance belongs in the Skill interaction, not in an extra A6 README workflow paragraph.
 
 ## Verification
 

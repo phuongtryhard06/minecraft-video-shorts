@@ -1,0 +1,79 @@
+{
+  "success": true,
+  "elapsed_seconds": 568.3,
+  "shots_count": 5,
+  "total_duration": 45.0,
+  "total_size_bytes": 144426983,
+  "shots": [
+    {
+      "shot_index": 1,
+      "filename": "shot1_hook.mp4",
+      "path": "D:\\du_an\\minecraft-video-shorts\\output\\3d_shots_oak_forest_treehouse\\shot1_hook.mp4",
+      "valid": true,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "1080:1920",
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": "30/1",
+      "duration": 8.0,
+      "size_bytes": 24233612
+    },
+    {
+      "shot_index": 2,
+      "filename": "shot2_tension.mp4",
+      "path": "D:\\du_an\\minecraft-video-shorts\\output\\3d_shots_oak_forest_treehouse\\shot2_tension.mp4",
+      "valid": true,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "1080:1920",
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": "30/1",
+      "duration": 9.0,
+      "size_bytes": 26683150
+    },
+    {
+      "shot_index": 3,
+      "filename": "shot3_pause.mp4",
+      "path": "D:\\du_an\\minecraft-video-shorts\\output\\3d_shots_oak_forest_treehouse\\shot3_pause.mp4",
+      "valid": true,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "1080:1920",
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": "30/1",
+      "duration": 9.0,
+      "size_bytes": 19944879
+    },
+    {
+      "shot_index": 4,
+      "filename": "shot4_climax.mp4",
+      "path": "D:\\du_an\\minecraft-video-shorts\\output\\3d_shots_oak_forest_treehouse\\shot4_climax.mp4",
+      "valid": true,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "1080:1920",
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": "30/1",
+      "duration": 9.0,
+      "size_bytes": 33924516
+    },
+    {
+      "shot_index": 5,
+      "filename": "shot5_cta.mp4",
+      "path": "D:\\du_an\\minecraft-video-shorts\\output\\3d_shots_oak_forest_treehouse\\shot5_cta.mp4",
+      "valid": true,
+      "width": 1080,
+      "height": 1920,
+      "aspect": "1080:1920",
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "fps": "30/1",
+      "duration": 10.0,
+      "size_bytes": 39640826
+    }
+  ]
+}

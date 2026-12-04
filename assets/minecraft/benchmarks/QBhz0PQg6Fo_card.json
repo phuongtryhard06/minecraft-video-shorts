@@ -1,0 +1,25 @@
+{
+  "video_id": "QBhz0PQg6Fo",
+  "title": "Baby JJ WON’T Share His Cake! 😂🍰 - MAIZEN Minecraft Animation #shorts #funny",
+  "channel": "Minoku Animation",
+  "style_category": "Style M2 (Expressive Character Comedy)",
+  "duration_seconds": 28,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "has_transcript": false,
+  "retention_mechanisms": {
+    "hook_0_3s": "Exaggerated facial tantrum and cake slap sound effect",
+    "pacing": "1.5s snappy comedic cuts",
+    "subtitles": "Playful pop-in cartoon font with bouncing emoji tags",
+    "audio": "Comedic pizzicato strings + squeaky character dialogue"
+  },
+  "character_rigs": [
+    "Baby JJ (Maizen)",
+    "Mike"
+  ],
+  "environment": "Bright oak kitchen interior with birthday decorations",
+  "key_sfx_cues": [
+    "assets/minecraft/sfx/anvil_hit.ogg",
+    "assets/minecraft/sfx/level_up.ogg"
+  ]
+}

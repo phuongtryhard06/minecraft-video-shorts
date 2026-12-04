@@ -1,11 +1,11 @@
-# Stickman Video Director Skill Design
+# minecraft Video Director Skill Design
 
 Date: 2026-08-03
 Status: Approved conversational design, pending written-spec review
 
 ## Objective
 
-Create an open-source Codex Skill that turns a user's source copy into a production package for an approximately one-minute English stick-figure video made with Gemini Omni Flash.
+Create an open-source Codex Skill that turns a user's source copy into a production package for an approximately one-minute English voxel character video made with Gemini Omni Flash.
 
 The result must feel visually dense despite its minimalist line-art style. It must support both black-on-white and white-on-black themes, allow saturated accent colors, and produce six independently usable prompts for approximately ten-second clips.
 
@@ -15,14 +15,14 @@ The Skill does not call the video model or edit the generated clips. It plans th
 
 ### 1. Trigger and required setup
 
-Use the Skill when a user supplies copy, notes, an article, or a topic and asks for a stick-figure explainer, motivational short, kinetic line-animation video, or Omni Flash prompt package.
+Use the Skill when a user supplies copy, notes, an article, or a topic and asks for a voxel character explainer, motivational short, kinetic line-animation video, or Omni Flash prompt package.
 
 Before planning the video, determine whether these two required choices are known:
 
 1. Aspect ratio: `16:9`, `9:16`, or `1:1`
 2. Theme:
-   - light: white background with black stick figures
-   - dark: black background with white stick figures
+   - light: white background with black voxel characters
+   - dark: black background with white voxel characters
 
 If either choice is missing, ask for all missing choices in one concise setup message. Do not silently select defaults. Do not repeat a question whose answer is already present in the user's request.
 
@@ -47,7 +47,7 @@ Present a director's proposal before writing the final model prompts. The propos
 
 The storyboard columns are:
 
-| Time | Narrative purpose | Stick-figure scene | Motion, camera, and transition | English VO | Reference translation | BGM / SFX |
+| Time | Narrative purpose | voxel character scene | Motion, camera, and transition | English VO | Reference translation | BGM / SFX |
 |---|---|---|---|---|---|---|
 
 Each scene description must specify the character's continuous action, at least three timed visual beats, relevant visual metaphors, accent-color usage, camera movement, sound cues, and a transition connection to the next clip.
@@ -101,7 +101,7 @@ Each ten-second clip contains three internal beats:
 
 Require a perceptible visual change at least every two to three seconds. Each clip uses at least four of these devices:
 
-- expressive stick-figure action
+- expressive voxel character action
 - environmental transformation
 - concrete visual metaphor
 - diagram, arrow, symbol, or brief keyword
@@ -113,7 +113,7 @@ Require a perceptible visual change at least every two to three seconds. Each cl
 
 Visual events must reinforce the spoken idea. Do not add arbitrary spectacle merely to increase activity.
 
-Keep the base background and stick figure strictly monochrome. Use no more than three saturated accent colors across the full video, generally assigning one dominant accent to each clip. Accent colors represent concepts such as danger, anxiety, energy, discovery, or success.
+Keep the base background and voxel character strictly monochrome. Use no more than three saturated accent colors across the full video, generally assigning one dominant accent to each clip. Accent colors represent concepts such as danger, anxiety, energy, discovery, or success.
 
 On-screen text is optional and limited to two to five English words per appearance. State the exact intended text and prohibit all unintended text.
 
@@ -131,7 +131,7 @@ Lock these characteristics across every clip:
 
 Use this distinction in prompt language:
 
-> rapid scene changes, kinetic motion-graphic transformations, and frequent visual events, while preserving an identical stick-figure design, constant line weight, and strict temporal consistency
+> rapid scene changes, kinetic motion-graphic transformations, and frequent visual events, while preserving an identical voxel character design, constant line weight, and strict temporal consistency
 
 Avoid the ambiguous phrase `rapid style changes`, which may cause the model to change the drawing style or character design.
 
@@ -206,11 +206,11 @@ Before presenting Phase B, verify:
 The repository structure is:
 
 ```text
-stickman-video-director/
+minecraft-video-director/
 ├── README.md
 ├── LICENSE
 └── skills/
-    └── directing-stickman-videos/
+    └── directing-minecraft-videos/
         ├── SKILL.md
         ├── agents/
         │   └── openai.yaml
@@ -247,4 +247,4 @@ Success requires correct setup gating, explicit Phase A approval, a 130–150-wo
 
 ## Acceptance Criteria
 
-The design is complete when a user can provide source material, choose aspect ratio and light/dark theme, approve a readable director's proposal, and receive six detailed Omni Flash prompts that form a coherent one-minute English-narrated stick-figure video with dense, relevant visual activity.
+The design is complete when a user can provide source material, choose aspect ratio and light/dark theme, approve a readable director's proposal, and receive six detailed Omni Flash prompts that form a coherent one-minute English-narrated voxel character video with dense, relevant visual activity.

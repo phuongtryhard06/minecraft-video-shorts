@@ -1,0 +1,161 @@
+{
+  "manifest_version": "2.0.0",
+  "generated_at": "2026-11-14T18:09:24Z",
+  "provider": "mock",
+  "voice_set": "vi_dramatic_hackker",
+  "total_shots": 2,
+  "total_dialogue_duration": 3.0,
+  "total_video_duration": 3.3,
+  "timing_tolerance_ms": 100,
+  "all_timing_verified": true,
+  "checklist_summary": {
+    "total_checks": 8,
+    "pending": 8,
+    "verified": 0,
+    "failed": 0
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "shot_id": "shot_01_steve",
+      "speaker": "Steve",
+      "dialogue_text": "Tim thay roi!",
+      "audio_stem": {
+        "file": "C:/Users/HP Laptop/AppData/Local/Temp/pytest-of-HP Laptop/pytest-13/test_tier4_generate_ai_shots_b0/ai_shots_orch/dialogue_stems/turn_01_Steve.mp3",
+        "audio_start": 0.5,
+        "audio_end": 2.0,
+        "raw_audio_duration": 1.5,
+        "pacing_gap_after": 0.15
+      },
+      "timing": {
+        "target_duration": 1.65,
+        "raw_generated_duration": 1.65,
+        "aligned_duration": 1.65,
+        "delta_ms": 0.0,
+        "tolerance_passed": true,
+        "alignment_action": "passthrough"
+      },
+      "video_files": {
+        "raw_video": "C:/Users/HP Laptop/AppData/Local/Temp/pytest-of-HP Laptop/pytest-13/test_tier4_generate_ai_shots_b0/ai_shots_orch/raw_shot_01_steve.mp4",
+        "aligned_video": "C:/Users/HP Laptop/AppData/Local/Temp/pytest-of-HP Laptop/pytest-13/test_tier4_generate_ai_shots_b0/ai_shots_orch/shot_01_steve.mp4",
+        "resolution": "1080x1920",
+        "fps": 30
+      },
+      "visual_prompt": {
+        "tier1_environment": "Overworld Plains clearing on a strict 1-meter voxel grid. Rustic survival base with oak wood planks, stripped oak log corner pillars, and mossy cobblestone foundation. Lush green grass blocks with 16x16 nearest-neighbor pixel noise textures, red poppies, and yellow dandelions under warm golden hour sunlight with volumetric god rays.",
+        "tier2_character_rig": "Canonical 3D Minecraft Steve (8x8x8 head, 8x12x4 torso, 4x12x4 limbs) wearing a short-sleeved cyan cotton tunic, dark blue denim trousers, and charcoal block work shoes. Rigid vanilla box joint pivots with extruded 0.5 voxel hair layer. In his right hand, Steve firmly grips a glowing cyan diamond pickaxe or sword.",
+        "tier3_camera_choreography": "Over-The-Shoulder (OTS) Standoff. 35mm lens, camera elevated at eye level plus 0.5 meters, looking down at a 22-degree downward tilt past the character's right shoulder toward the focal point. Slow, steady continuous dolly push forward heightening spatial confrontation within 9:16 vertical safe margins.",
+        "tier4_action_blocking": "[0–0.5s] Steve establishes solid stance on the voxel grid, holding tool firmly in hand. [0.5–1.2s] Steps forward with decisive arm gesture and articulates dialogue delivery. [1.2–1.6s] Holds assertive hero posture as dramatic lighting highlights the silhouette.",
+        "tier5_render_lighting": "3D Minecraft animation, Blender Cycles ray-traced voxel aesthetic. High-key natural golden-hour sunlight casting crisp, square contact shadow discs beneath feet. Ray-traced ambient occlusion in block crevices. Crisp 16x16 nearest-neighbor pixel noise textures with zero polygon mesh smoothing. Natural descriptive color terms only: vivid cyan, deep denim indigo, earthy moss green, charcoal black, warm honey gold. Strictly zero hexadecimal or RGB codes.",
+        "audio_mandate": "Audio voiceover only, strictly no speech bubbles, no dialogue boxes, no floating text.",
+        "negative_prompt": "Strictly 3D Minecraft voxel aesthetic; no 2D line figures, no 2D sketch lines, no flat unshaded illustrations, no non-voxel spheres, no wireframe characters, no wireframe limbs, no hollow circle heads, no hairline extremities, no non-voxel circular geometry, no flat unshaded sketch drawings, no monochrome line art, no flat unshaded backgrounds, no photorealistic human skin, no skin pores, no realistic human faces, no curved organic human anatomy, no non-voxel humanoid meshes, no smooth round spherical blocks, no organic curved terrain, no non-grid geometry, no blurry low-res textures, no polygon mesh tearing, no melting or liquid morphing objects, no visible words, no on-screen text, no baked-in subtitles, no captions, no speech bubbles, no comic dialog balloons, no watermarks, no user interface overlays, no raw hexadecimal color codes, no RGB notation, no extra limbs, no detached floating limbs.",
+        "full_prompt": "[STYLE]: Style M1 Classic Voxel Adventure (3D Minecraft Animation)\n[OUTPUT SPECIFICATION]: Duration: 1.65s | Aspect Ratio: 9:16 | FPS: 30 | Resolution: 1080x1920\n\n[ENVIRONMENT & BIOME]: Overworld Plains clearing on a strict 1-meter voxel grid. Rustic survival base with oak wood planks, stripped oak log corner pillars, and mossy cobblestone foundation. Lush green grass blocks with 16x16 nearest-neighbor pixel noise textures, red poppies, and yellow dandelions under warm golden hour sunlight with volumetric god rays.\n\n[CHARACTER RIG & VISUAL ANCHOR]: Canonical 3D Minecraft Steve (8x8x8 head, 8x12x4 torso, 4x12x4 limbs) wearing a short-sleeved cyan cotton tunic, dark blue denim trousers, and charcoal block work shoes. Rigid vanilla box joint pivots with extruded 0.5 voxel hair layer. In his right hand, Steve firmly grips a glowing cyan diamond pickaxe or sword.\n\n[CAMERA CHOREOGRAPHY]: Over-The-Shoulder (OTS) Standoff. 35mm lens, camera elevated at eye level plus 0.5 meters, looking down at a 22-degree downward tilt past the character's right shoulder toward the focal point. Slow, steady continuous dolly push forward heightening spatial confrontation within 9:16 vertical safe margins.\n\n[ACTION BLOCKING]:\n[0–0.5s] Steve establishes solid stance on the voxel grid, holding tool firmly in hand. [0.5–1.2s] Steps forward with decisive arm gesture and articulates dialogue delivery. [1.2–1.6s] Holds assertive hero posture as dramatic lighting highlights the silhouette.\n\n[RENDER & LIGHTING]: 3D Minecraft animation, Blender Cycles ray-traced voxel aesthetic. High-key natural golden-hour sunlight casting crisp, square contact shadow discs beneath feet. Ray-traced ambient occlusion in block crevices. Crisp 16x16 nearest-neighbor pixel noise textures with zero polygon mesh smoothing. Natural descriptive color terms only: vivid cyan, deep denim indigo, earthy moss green, charcoal black, warm honey gold. Strictly zero hexadecimal or RGB codes.\n\nAudio voiceover only, strictly no speech bubbles, no dialogue boxes, no floating text.\nVoiceover Line: \"Tim thay roi!\"\n\n[NEGATIVE CONSTRAINTS]: Strictly 3D Minecraft voxel aesthetic; no 2D line figures, no 2D sketch lines, no flat unshaded illustrations, no non-voxel spheres, no wireframe characters, no wireframe limbs, no hollow circle heads, no hairline extremities, no non-voxel circular geometry, no flat unshaded sketch drawings, no monochrome line art, no flat unshaded backgrounds, no photorealistic human skin, no skin pores, no realistic human faces, no curved organic human anatomy, no non-voxel humanoid meshes, no smooth round spherical blocks, no organic curved terrain, no non-grid geometry, no blurry low-res textures, no polygon mesh tearing, no melting or liquid morphing objects, no visible words, no on-screen text, no baked-in subtitles, no captions, no speech bubbles, no comic dialog balloons, no watermarks, no user interface overlays, no raw hexadecimal color codes, no RGB notation, no extra limbs, no detached floating limbs."
+      },
+      "visual_checklist": [
+        {
+          "check_id": "chk_01_01_character",
+          "category": "character_prop",
+          "item": "Speaker Steve has canonical Minecraft rig and holds appropriate item/tool",
+          "script_reference": "Tim thay roi!",
+          "status": "pending",
+          "reviewer_notes": ""
+        },
+        {
+          "check_id": "chk_01_02_action",
+          "category": "action_fidelity",
+          "item": "Character action directly reflects dialogue emotion and movement: 'Tim thay roi!'",
+          "script_reference": "Tim thay roi!",
+          "status": "pending",
+          "reviewer_notes": ""
+        },
+        {
+          "check_id": "chk_01_03_composition",
+          "category": "composition",
+          "item": "1080x1920 vertical 9:16 safe margin respected; no critical action cut off by UI",
+          "script_reference": "N/A",
+          "status": "pending",
+          "reviewer_notes": ""
+        },
+        {
+          "check_id": "chk_01_04_continuity",
+          "category": "continuity",
+          "item": "Voxel environment matches Overworld Plains palette and maintains spatial continuity",
+          "script_reference": "N/A",
+          "status": "pending",
+          "reviewer_notes": ""
+        }
+      ]
+    },
+    {
+      "shot_index": 2,
+      "shot_id": "shot_02_alex",
+      "speaker": "Alex",
+      "dialogue_text": "Mau chay thoi!",
+      "audio_stem": {
+        "file": "C:/Users/HP Laptop/AppData/Local/Temp/pytest-of-HP Laptop/pytest-13/test_tier4_generate_ai_shots_b0/ai_shots_orch/dialogue_stems/turn_02_Alex.mp3",
+        "audio_start": 2.15,
+        "audio_end": 3.65,
+        "raw_audio_duration": 1.5,
+        "pacing_gap_after": 0.15
+      },
+      "timing": {
+        "target_duration": 1.65,
+        "raw_generated_duration": 1.65,
+        "aligned_duration": 1.65,
+        "delta_ms": 0.0,
+        "tolerance_passed": true,
+        "alignment_action": "passthrough"
+      },
+      "video_files": {
+        "raw_video": "C:/Users/HP Laptop/AppData/Local/Temp/pytest-of-HP Laptop/pytest-13/test_tier4_generate_ai_shots_b0/ai_shots_orch/raw_shot_02_alex.mp4",
+        "aligned_video": "C:/Users/HP Laptop/AppData/Local/Temp/pytest-of-HP Laptop/pytest-13/test_tier4_generate_ai_shots_b0/ai_shots_orch/shot_02_alex.mp4",
+        "resolution": "1080x1920",
+        "fps": 30
+      },
+      "visual_prompt": {
+        "tier1_environment": "Overworld Plains clearing on a strict 1-meter voxel grid. Rustic survival base with oak wood planks, stripped oak log corner pillars, and mossy cobblestone foundation. Lush green grass blocks with 16x16 nearest-neighbor pixel noise textures, red poppies, and yellow dandelions under warm golden hour sunlight with volumetric god rays.",
+        "tier2_character_rig": "Canonical 3D Minecraft Alex (8x8x8 head, 8x12x3 slim torso, 3x12x4 limbs) with layered ginger orange hair bangs extruded 0.8 voxels, vivid emerald-green pixel eyes, wearing a lime-green tunic, brown trousers, and dark charcoal boots. Holding an enchanted bow with drawn arrow or diamond sword in ready combat posture.",
+        "tier3_camera_choreography": "The Dramatic Low-Angle Dutch Hero Shot. 24mm wide-angle lens, camera positioned at hip height (y ≈ 0.8m), tilted up 30 degrees with an 8-degree Dutch roll along the dynamic diagonal axis. Slow upward crane creep emphasizing dominance and tension in vertical composition.",
+        "tier4_action_blocking": "[0–0.5s] Alex establishes solid stance on the voxel grid, holding tool firmly in hand. [0.5–1.2s] Steps forward with decisive arm gesture and articulates dialogue delivery. [1.2–1.6s] Holds assertive hero posture as dramatic lighting highlights the silhouette.",
+        "tier5_render_lighting": "3D Minecraft animation, Blender Cycles ray-traced voxel aesthetic. High-key natural golden-hour sunlight casting crisp, square contact shadow discs beneath feet. Ray-traced ambient occlusion in block crevices. Crisp 16x16 nearest-neighbor pixel noise textures with zero polygon mesh smoothing. Natural descriptive color terms only: vivid cyan, deep denim indigo, earthy moss green, charcoal black, warm honey gold. Strictly zero hexadecimal or RGB codes.",
+        "audio_mandate": "Audio voiceover only, strictly no speech bubbles, no dialogue boxes, no floating text.",
+        "negative_prompt": "Strictly 3D Minecraft voxel aesthetic; no 2D line figures, no 2D sketch lines, no flat unshaded illustrations, no non-voxel spheres, no wireframe characters, no wireframe limbs, no hollow circle heads, no hairline extremities, no non-voxel circular geometry, no flat unshaded sketch drawings, no monochrome line art, no flat unshaded backgrounds, no photorealistic human skin, no skin pores, no realistic human faces, no curved organic human anatomy, no non-voxel humanoid meshes, no smooth round spherical blocks, no organic curved terrain, no non-grid geometry, no blurry low-res textures, no polygon mesh tearing, no melting or liquid morphing objects, no visible words, no on-screen text, no baked-in subtitles, no captions, no speech bubbles, no comic dialog balloons, no watermarks, no user interface overlays, no raw hexadecimal color codes, no RGB notation, no extra limbs, no detached floating limbs.",
+        "full_prompt": "[STYLE]: Style M1 Classic Voxel Adventure (3D Minecraft Animation)\n[OUTPUT SPECIFICATION]: Duration: 1.65s | Aspect Ratio: 9:16 | FPS: 30 | Resolution: 1080x1920\n\n[ENVIRONMENT & BIOME]: Overworld Plains clearing on a strict 1-meter voxel grid. Rustic survival base with oak wood planks, stripped oak log corner pillars, and mossy cobblestone foundation. Lush green grass blocks with 16x16 nearest-neighbor pixel noise textures, red poppies, and yellow dandelions under warm golden hour sunlight with volumetric god rays.\n\n[CHARACTER RIG & VISUAL ANCHOR]: Canonical 3D Minecraft Alex (8x8x8 head, 8x12x3 slim torso, 3x12x4 limbs) with layered ginger orange hair bangs extruded 0.8 voxels, vivid emerald-green pixel eyes, wearing a lime-green tunic, brown trousers, and dark charcoal boots. Holding an enchanted bow with drawn arrow or diamond sword in ready combat posture.\n\n[CAMERA CHOREOGRAPHY]: The Dramatic Low-Angle Dutch Hero Shot. 24mm wide-angle lens, camera positioned at hip height (y ≈ 0.8m), tilted up 30 degrees with an 8-degree Dutch roll along the dynamic diagonal axis. Slow upward crane creep emphasizing dominance and tension in vertical composition.\n\n[ACTION BLOCKING]:\n[0–0.5s] Alex establishes solid stance on the voxel grid, holding tool firmly in hand. [0.5–1.2s] Steps forward with decisive arm gesture and articulates dialogue delivery. [1.2–1.6s] Holds assertive hero posture as dramatic lighting highlights the silhouette.\n\n[RENDER & LIGHTING]: 3D Minecraft animation, Blender Cycles ray-traced voxel aesthetic. High-key natural golden-hour sunlight casting crisp, square contact shadow discs beneath feet. Ray-traced ambient occlusion in block crevices. Crisp 16x16 nearest-neighbor pixel noise textures with zero polygon mesh smoothing. Natural descriptive color terms only: vivid cyan, deep denim indigo, earthy moss green, charcoal black, warm honey gold. Strictly zero hexadecimal or RGB codes.\n\nAudio voiceover only, strictly no speech bubbles, no dialogue boxes, no floating text.\nVoiceover Line: \"Mau chay thoi!\"\n\n[NEGATIVE CONSTRAINTS]: Strictly 3D Minecraft voxel aesthetic; no 2D line figures, no 2D sketch lines, no flat unshaded illustrations, no non-voxel spheres, no wireframe characters, no wireframe limbs, no hollow circle heads, no hairline extremities, no non-voxel circular geometry, no flat unshaded sketch drawings, no monochrome line art, no flat unshaded backgrounds, no photorealistic human skin, no skin pores, no realistic human faces, no curved organic human anatomy, no non-voxel humanoid meshes, no smooth round spherical blocks, no organic curved terrain, no non-grid geometry, no blurry low-res textures, no polygon mesh tearing, no melting or liquid morphing objects, no visible words, no on-screen text, no baked-in subtitles, no captions, no speech bubbles, no comic dialog balloons, no watermarks, no user interface overlays, no raw hexadecimal color codes, no RGB notation, no extra limbs, no detached floating limbs."
+      },
+      "visual_checklist": [
+        {
+          "check_id": "chk_02_01_character",
+          "category": "character_prop",
+          "item": "Speaker Alex has canonical Minecraft rig and holds appropriate item/tool",
+          "script_reference": "Mau chay thoi!",
+          "status": "pending",
+          "reviewer_notes": ""
+        },
+        {
+          "check_id": "chk_02_02_action",
+          "category": "action_fidelity",
+          "item": "Character action directly reflects dialogue emotion and movement: 'Mau chay thoi!'",
+          "script_reference": "Mau chay thoi!",
+          "status": "pending",
+          "reviewer_notes": ""
+        },
+        {
+          "check_id": "chk_02_03_composition",
+          "category": "composition",
+          "item": "1080x1920 vertical 9:16 safe margin respected; no critical action cut off by UI",
+          "script_reference": "N/A",
+          "status": "pending",
+          "reviewer_notes": ""
+        },
+        {
+          "check_id": "chk_02_04_continuity",
+          "category": "continuity",
+          "item": "Voxel environment matches Overworld Plains palette and maintains spatial continuity",
+          "script_reference": "N/A",
+          "status": "pending",
+          "reviewer_notes": ""
+        }
+      ]
+    }
+  ]
+}

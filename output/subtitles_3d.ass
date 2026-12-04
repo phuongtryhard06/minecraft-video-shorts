@@ -1,0 +1,169 @@
+[Script Info]
+Title: 3D Minecraft Shorts Master Subtitles
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Montserrat,58,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,8,3,2,60,60,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.38,Default,,0,0,0,,{\c&H00D7FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Chúng{\r\c&H00D7FF&}
+Dialogue: 0,0:00:00.38,0:00:00.60,Default,,0,0,0,,{\c&H00D7FF&\b1}Chúng {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mày{\r\c&H00D7FF&}
+Dialogue: 0,0:00:00.60,0:00:00.76,Default,,0,0,0,,{\c&H00D7FF&\b1}Chúng mày {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đã{\r\c&H00D7FF&}
+Dialogue: 0,0:00:00.76,0:00:00.98,Default,,0,0,0,,{\c&H00D7FF&\b1}Chúng mày đã {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}sẵn{\r\c&H00D7FF&}
+Dialogue: 0,0:00:00.98,0:00:01.28,Default,,0,0,0,,{\c&H00D7FF&\b1}Chúng mày đã sẵn\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}sàng{\r\c&H00D7FF&}
+Dialogue: 0,0:00:01.28,0:00:01.59,Default,,0,0,0,,{\c&H00D7FF&\b1}Chúng mày đã sẵn\Nsàng {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}chưa?{\r\c&H00D7FF&}
+Dialogue: 0,0:00:01.59,0:00:01.81,Default,,0,0,0,,{\c&H00D7FF&\b1}Chúng mày đã sẵn\Nsàng chưa? {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Đầu{\r\c&H00D7FF&}
+Dialogue: 0,0:00:01.81,0:00:02.12,Default,,0,0,0,,{\c&H00D7FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}tiên{\r\c&H00D7FF&}
+Dialogue: 0,0:00:02.12,0:00:02.27,Default,,0,0,0,,{\c&H00D7FF&\b1}tiên {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}để{\r\c&H00D7FF&}
+Dialogue: 0,0:00:02.27,0:00:02.49,Default,,0,0,0,,{\c&H00D7FF&\b1}tiên để {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}tao{\r\c&H00D7FF&}
+Dialogue: 0,0:00:02.49,0:00:02.72,Default,,0,0,0,,{\c&H00D7FF&\b1}tiên để tao {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nhé!{\r\c&H00D7FF&}
+Dialogue: 0,0:00:02.72,0:00:02.87,Default,,0,0,0,,{\c&H00D7FF&\b1}tiên để tao nhé!\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Vỡ{\r\c&H00D7FF&}
+Dialogue: 0,0:00:02.87,0:00:03.02,Default,,0,0,0,,{\c&H00D7FF&\b1}tiên để tao nhé!\NVỡ {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ra{\r\c&H00D7FF&}
+Dialogue: 0,0:00:03.02,0:00:03.25,Default,,0,0,0,,{\c&H00D7FF&\b1}tiên để tao nhé!\NVỡ ra {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nào!{\r\c&H00D7FF&}
+Dialogue: 0,0:00:03.25,0:00:03.54,Default,,0,0,0,,{\c&H00D7FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Cái{\r\c&H00D7FF&}
+Dialogue: 0,0:00:03.54,0:00:03.92,Default,,0,0,0,,{\c&H00D7FF&\b1}Cái {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}tiếp{\r\c&H00D7FF&}
+Dialogue: 0,0:00:03.92,0:00:04.30,Default,,0,0,0,,{\c&H00D7FF&\b1}Cái tiếp {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}theo{\r\c&H00D7FF&}
+Dialogue: 0,0:00:04.30,0:00:04.59,Default,,0,0,0,,{\c&H00D7FF&\b1}Cái tiếp theo {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}cho{\r\c&H00D7FF&}
+Dialogue: 0,0:00:04.59,0:00:04.78,Default,,0,0,0,,{\c&H00D7FF&\b1}Cái tiếp theo cho\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ta!{\r\c&H00D7FF&}
+Dialogue: 0,0:00:04.78,0:00:05.26,Default,,0,0,0,,{\c&H00D7FF&\b1}Cái tiếp theo cho\Nta! {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Chúng{\r\c&H00D7FF&}
+Dialogue: 0,0:00:05.26,0:00:05.54,Default,,0,0,0,,{\c&H00D7FF&\b1}Cái tiếp theo cho\Nta! Chúng {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mày{\r\c&H00D7FF&}
+Dialogue: 0,0:00:05.54,0:00:05.93,Default,,0,0,0,,{\c&H00D7FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}thấy...{\r\c&H00D7FF&}
+Dialogue: 0,0:00:05.93,0:00:06.12,Default,,0,0,0,,{\c&H00D7FF&\b1}thấy... {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Ôi{\r\c&H00D7FF&}
+Dialogue: 0,0:00:06.12,0:00:06.31,Default,,0,0,0,,{\c&H00D7FF&\b1}thấy... Ôi {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mẹ{\r\c&H00D7FF&}
+Dialogue: 0,0:00:06.31,0:00:06.50,Default,,0,0,0,,{\c&H00D7FF&\b1}thấy... Ôi mẹ {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ơi!{\r\c&H00D7FF&}
+Dialogue: 0,0:00:06.50,0:00:06.83,Default,,0,0,0,,{\c&HFFE500&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Cười{\r\c&HFFE500&}
+Dialogue: 0,0:00:06.83,0:00:07.15,Default,,0,0,0,,{\c&HFFE500&\b1}Cười {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}chết{\r\c&HFFE500&}
+Dialogue: 0,0:00:07.15,0:00:07.32,Default,,0,0,0,,{\c&HFFE500&\b1}Cười chết {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ta{\r\c&HFFE500&}
+Dialogue: 0,0:00:07.32,0:00:07.56,Default,,0,0,0,,{\c&HFFE500&\b1}Cười chết ta {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}rồi{\r\c&HFFE500&}
+Dialogue: 0,0:00:07.56,0:00:07.89,Default,,0,0,0,,{\c&HFFE500&\b1}Cười chết ta rồi\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}trời{\r\c&HFFE500&}
+Dialogue: 0,0:00:07.89,0:00:08.05,Default,,0,0,0,,{\c&HFFE500&\b1}Cười chết ta rồi\Ntrời {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ơi!{\r\c&HFFE500&}
+Dialogue: 0,0:00:08.05,0:00:08.30,Default,,0,0,0,,{\c&HFFE500&\b1}Cười chết ta rồi\Ntrời ơi! {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Lần{\r\c&HFFE500&}
+Dialogue: 0,0:00:08.30,0:00:08.55,Default,,0,0,0,,{\c&HFFE500&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}này{\r\c&HFFE500&}
+Dialogue: 0,0:00:08.55,0:00:08.71,Default,,0,0,0,,{\c&HFFE500&\b1}này {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}để{\r\c&HFFE500&}
+Dialogue: 0,0:00:08.71,0:00:08.87,Default,,0,0,0,,{\c&HFFE500&\b1}này để {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ta{\r\c&HFFE500&}
+Dialogue: 0,0:00:08.87,0:00:09.12,Default,,0,0,0,,{\c&HFFE500&\b1}này để ta {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}thể{\r\c&HFFE500&}
+Dialogue: 0,0:00:09.12,0:00:09.45,Default,,0,0,0,,{\c&HFFE500&\b1}này để ta thể\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}hiện{\r\c&HFFE500&}
+Dialogue: 0,0:00:09.45,0:00:09.69,Default,,0,0,0,,{\c&HFFE500&\b1}này để ta thể\Nhiện {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nhé!{\r\c&HFFE500&}
+Dialogue: 0,0:00:09.69,0:00:10.10,Default,,0,0,0,,{\c&HFFE500&\b1}này để ta thể\Nhiện nhé! {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Chúng{\r\c&HFFE500&}
+Dialogue: 0,0:00:10.10,0:00:10.35,Default,,0,0,0,,{\c&HFFE500&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mày{\r\c&HFFE500&}
+Dialogue: 0,0:00:10.35,0:00:10.59,Default,,0,0,0,,{\c&HFFE500&\b1}mày {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}xem{\r\c&HFFE500&}
+Dialogue: 0,0:00:10.59,0:00:10.84,Default,,0,0,0,,{\c&HFFE500&\b1}mày xem {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đây{\r\c&HFFE500&}
+Dialogue: 0,0:00:10.84,0:00:11.00,Default,,0,0,0,,{\c&HFFE500&\b1}mày xem đây {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nè!{\r\c&HFFE500&}
+Dialogue: 0,0:00:11.00,0:00:11.17,Default,,0,0,0,,{\c&HFFE500&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Cú{\r\c&HFFE500&}
+Dialogue: 0,0:00:11.17,0:00:11.43,Default,,0,0,0,,{\c&HFFE500&\b1}Cú {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đấm{\r\c&HFFE500&}
+Dialogue: 0,0:00:11.43,0:00:11.70,Default,,0,0,0,,{\c&HFFE500&\b1}Cú đấm {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}sấm{\r\c&HFFE500&}
+Dialogue: 0,0:00:11.70,0:00:11.96,Default,,0,0,0,,{\c&HFFE500&\b1}Cú đấm sấm {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}sét!{\r\c&HFFE500&}
+Dialogue: 0,0:00:11.96,0:00:12.30,Default,,0,0,0,,{\c&HFFE500&\b1}Cú đấm sấm sét!\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Tiếp{\r\c&HFFE500&}
+Dialogue: 0,0:00:12.30,0:00:12.48,Default,,0,0,0,,{\c&HFFE500&\b1}Cú đấm sấm sét!\NTiếp {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đi{\r\c&HFFE500&}
+Dialogue: 0,0:00:12.48,0:00:12.74,Default,,0,0,0,,{\c&HFFE500&\b1}Cú đấm sấm sét!\NTiếp đi {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nào!{\r\c&HFFE500&}
+Dialogue: 0,0:00:12.74,0:00:13.09,Default,,0,0,0,,{\c&HFFE500&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Mình{\r\c&HFFE500&}
+Dialogue: 0,0:00:13.09,0:00:13.43,Default,,0,0,0,,{\c&HFFE500&\b1}Mình {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đỉnh{\r\c&HFFE500&}
+Dialogue: 0,0:00:13.43,0:00:13.70,Default,,0,0,0,,{\c&HFFE500&\b1}Mình đỉnh {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}quá,{\r\c&HFFE500&}
+Dialogue: 0,0:00:13.70,0:00:14.13,Default,,0,0,0,,{\c&HFFE500&\b1}Mình đỉnh quá, {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}chúng{\r\c&HFFE500&}
+Dialogue: 0,0:00:14.13,0:00:14.39,Default,,0,0,0,,{\c&HFFE500&\b1}Mình đỉnh quá, chúng\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mày{\r\c&HFFE500&}
+Dialogue: 0,0:00:14.39,0:00:14.74,Default,,0,0,0,,{\c&HFFE500&\b1}Mình đỉnh quá, chúng\Nmày {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}thấy{\r\c&HFFE500&}
+Dialogue: 0,0:00:14.74,0:00:15.00,Default,,0,0,0,,{\c&HFFE500&\b1}Mình đỉnh quá, chúng\Nmày thấy {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}sao?{\r\c&HFFE500&}
+Dialogue: 0,0:00:15.00,0:00:15.26,Default,,0,0,0,,{\c&H00D7FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Ghê{\r\c&H00D7FF&}
+Dialogue: 0,0:00:15.26,0:00:15.51,Default,,0,0,0,,{\c&H00D7FF&\b1}Ghê {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}vậy{\r\c&H00D7FF&}
+Dialogue: 0,0:00:15.51,0:00:15.77,Default,,0,0,0,,{\c&H00D7FF&\b1}Ghê vậy {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}sao?{\r\c&H00D7FF&}
+Dialogue: 0,0:00:15.77,0:00:16.03,Default,,0,0,0,,{\c&H00D7FF&\b1}Ghê vậy sao? {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Chả{\r\c&H00D7FF&}
+Dialogue: 0,0:00:16.03,0:00:16.20,Default,,0,0,0,,{\c&H00D7FF&\b1}Ghê vậy sao? Chả\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}là{\r\c&H00D7FF&}
+Dialogue: 0,0:00:16.20,0:00:16.37,Default,,0,0,0,,{\c&H00D7FF&\b1}Ghê vậy sao? Chả\Nlà {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}gì{\r\c&H00D7FF&}
+Dialogue: 0,0:00:16.37,0:00:16.54,Default,,0,0,0,,{\c&H00D7FF&\b1}Ghê vậy sao? Chả\Nlà gì {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}so{\r\c&H00D7FF&}
+Dialogue: 0,0:00:16.54,0:00:16.80,Default,,0,0,0,,{\c&H00D7FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}với{\r\c&H00D7FF&}
+Dialogue: 0,0:00:16.80,0:00:16.97,Default,,0,0,0,,{\c&H00D7FF&\b1}với {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ta{\r\c&H00D7FF&}
+Dialogue: 0,0:00:16.97,0:00:17.14,Default,,0,0,0,,{\c&H00D7FF&\b1}với ta {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}cả!{\r\c&H00D7FF&}
+Dialogue: 0,0:00:17.14,0:00:17.57,Default,,0,0,0,,{\c&H00D7FF&\b1}với ta cả! {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Chúng{\r\c&H00D7FF&}
+Dialogue: 0,0:00:17.57,0:00:17.83,Default,,0,0,0,,{\c&H00D7FF&\b1}với ta cả! Chúng\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mày{\r\c&H00D7FF&}
+Dialogue: 0,0:00:17.83,0:00:18.09,Default,,0,0,0,,{\c&H00D7FF&\b1}với ta cả! Chúng\Nmày {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}xem{\r\c&H00D7FF&}
+Dialogue: 0,0:00:18.09,0:00:18.34,Default,,0,0,0,,{\c&H00D7FF&\b1}với ta cả! Chúng\Nmày xem {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đây{\r\c&H00D7FF&}
+Dialogue: 0,0:00:18.34,0:00:18.51,Default,,0,0,0,,{\c&H00D7FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mà{\r\c&H00D7FF&}
+Dialogue: 0,0:00:18.51,0:00:18.77,Default,,0,0,0,,{\c&H00D7FF&\b1}mà {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}lác{\r\c&H00D7FF&}
+Dialogue: 0,0:00:18.77,0:00:19.03,Default,,0,0,0,,{\c&H00D7FF&\b1}mà lác {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mắt{\r\c&H00D7FF&}
+Dialogue: 0,0:00:19.03,0:00:19.20,Default,,0,0,0,,{\c&H00D7FF&\b1}mà lác mắt {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nè!{\r\c&H00D7FF&}
+Dialogue: 0,0:00:19.20,0:00:19.55,Default,,0,0,0,,{\c&H00D7FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Cút{\r\c&H00D7FF&}
+Dialogue: 0,0:00:19.55,0:00:19.78,Default,,0,0,0,,{\c&H00D7FF&\b1}Cút {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ra{\r\c&H00D7FF&}
+Dialogue: 0,0:00:19.78,0:00:20.12,Default,,0,0,0,,{\c&H00D7FF&\b1}Cút ra {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}cho{\r\c&H00D7FF&}
+Dialogue: 0,0:00:20.12,0:00:20.35,Default,,0,0,0,,{\c&H00D7FF&\b1}Cút ra cho {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ta!{\r\c&H00D7FF&}
+Dialogue: 0,0:00:20.35,0:00:20.81,Default,,0,0,0,,{\c&H00D7FF&\b1}Cút ra cho ta!\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Tiếp{\r\c&H00D7FF&}
+Dialogue: 0,0:00:20.81,0:00:21.04,Default,,0,0,0,,{\c&H00D7FF&\b1}Cút ra cho ta!\NTiếp {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đi{\r\c&H00D7FF&}
+Dialogue: 0,0:00:21.04,0:00:21.39,Default,,0,0,0,,{\c&H00D7FF&\b1}Cút ra cho ta!\NTiếp đi {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nào!{\r\c&H00D7FF&}
+Dialogue: 0,0:00:21.39,0:00:21.62,Default,,0,0,0,,{\c&H00D7FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Ôi{\r\c&H00D7FF&}
+Dialogue: 0,0:00:21.62,0:00:21.96,Default,,0,0,0,,{\c&H00D7FF&\b1}Ôi {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}cậu{\r\c&H00D7FF&}
+Dialogue: 0,0:00:21.96,0:00:22.42,Default,,0,0,0,,{\c&H00D7FF&\b1}Ôi cậu {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ngầu{\r\c&H00D7FF&}
+Dialogue: 0,0:00:22.42,0:00:22.77,Default,,0,0,0,,{\c&H00D7FF&\b1}Ôi cậu ngầu {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}quá{\r\c&H00D7FF&}
+Dialogue: 0,0:00:22.77,0:00:23.00,Default,,0,0,0,,{\c&H00D7FF&\b1}Ôi cậu ngầu quá\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đi!{\r\c&H00D7FF&}
+Dialogue: 0,0:00:23.00,0:00:23.37,Default,,0,0,0,,{\c&H3333FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Cuối{\r\c&H3333FF&}
+Dialogue: 0,0:00:23.37,0:00:23.73,Default,,0,0,0,,{\c&H3333FF&\b1}Cuối {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}cùng{\r\c&H3333FF&}
+Dialogue: 0,0:00:23.73,0:00:24.10,Default,,0,0,0,,{\c&H3333FF&\b1}Cuối cùng {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}cũng{\r\c&H3333FF&}
+Dialogue: 0,0:00:24.10,0:00:24.38,Default,,0,0,0,,{\c&H3333FF&\b1}Cuối cùng cũng {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đến{\r\c&H3333FF&}
+Dialogue: 0,0:00:24.38,0:00:24.65,Default,,0,0,0,,{\c&H3333FF&\b1}Cuối cùng cũng đến\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}tôi!{\r\c&H3333FF&}
+Dialogue: 0,0:00:24.65,0:00:24.93,Default,,0,0,0,,{\c&H3333FF&\b1}Cuối cùng cũng đến\Ntôi! {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Xem{\r\c&H3333FF&}
+Dialogue: 0,0:00:24.93,0:00:25.20,Default,,0,0,0,,{\c&H3333FF&\b1}Cuối cùng cũng đến\Ntôi! Xem {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}tôi{\r\c&H3333FF&}
+Dialogue: 0,0:00:25.20,0:00:25.48,Default,,0,0,0,,{\c&H3333FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đây!{\r\c&H3333FF&}
+Dialogue: 0,0:00:25.48,0:00:25.66,Default,,0,0,0,,{\c&H3333FF&\b1}đây! {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Vỡ{\r\c&H3333FF&}
+Dialogue: 0,0:00:25.66,0:00:25.85,Default,,0,0,0,,{\c&H3333FF&\b1}đây! Vỡ {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ra{\r\c&H3333FF&}
+Dialogue: 0,0:00:25.85,0:00:26.12,Default,,0,0,0,,{\c&H3333FF&\b1}đây! Vỡ ra {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nào!{\r\c&H3333FF&}
+Dialogue: 0,0:00:26.12,0:00:26.49,Default,,0,0,0,,{\c&H3333FF&\b1}đây! Vỡ ra nào!\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Tiếp{\r\c&H3333FF&}
+Dialogue: 0,0:00:26.49,0:00:26.77,Default,,0,0,0,,{\c&H3333FF&\b1}đây! Vỡ ra nào!\NTiếp {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}cho{\r\c&H3333FF&}
+Dialogue: 0,0:00:26.77,0:00:26.95,Default,,0,0,0,,{\c&H3333FF&\b1}đây! Vỡ ra nào!\NTiếp cho {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ta!{\r\c&H3333FF&}
+Dialogue: 0,0:00:26.95,0:00:27.13,Default,,0,0,0,,{\c&H3333FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Ôi{\r\c&H3333FF&}
+Dialogue: 0,0:00:27.13,0:00:27.32,Default,,0,0,0,,{\c&H3333FF&\b1}Ôi {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mẹ{\r\c&H3333FF&}
+Dialogue: 0,0:00:27.32,0:00:27.50,Default,,0,0,0,,{\c&H3333FF&\b1}Ôi mẹ {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ơi!{\r\c&H3333FF&}
+Dialogue: 0,0:00:27.50,0:00:28.03,Default,,0,0,0,,{\c&HFFFFFF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Khoan{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:28.03,0:00:28.24,Default,,0,0,0,,{\c&HFFFFFF&\b1}Khoan {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đã{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:28.24,0:00:28.55,Default,,0,0,0,,{\c&HFFFFFF&\b1}Khoan đã {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}các{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:28.55,0:00:28.87,Default,,0,0,0,,{\c&HFFFFFF&\b1}Khoan đã các {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}bạn!{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:28.87,0:00:29.08,Default,,0,0,0,,{\c&HFFFFFF&\b1}Khoan đã các bạn!\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Để{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:29.08,0:00:29.50,Default,,0,0,0,,{\c&HFFFFFF&\b1}Khoan đã các bạn!\NĐể {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}giúp{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:29.50,0:00:30.45,Default,,0,0,0,,{\c&HFFFFFF&\b1}Khoan đã các bạn!\NĐể giúp {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Herobrine{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:30.45,0:00:30.88,Default,,0,0,0,,{\c&HFFFFFF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đánh{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:30.88,0:00:31.09,Default,,0,0,0,,{\c&HFFFFFF&\b1}đánh {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}vỡ{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:31.09,0:00:31.51,Default,,0,0,0,,{\c&HFFFFFF&\b1}đánh vỡ {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}tảng{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:31.51,0:00:31.72,Default,,0,0,0,,{\c&HFFFFFF&\b1}đánh vỡ tảng {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đá,{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:31.72,0:00:32.04,Default,,0,0,0,,{\c&HFFFFFF&\b1}đánh vỡ tảng đá,\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}hãy{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:32.04,0:00:32.46,Default,,0,0,0,,{\c&HFFFFFF&\b1}đánh vỡ tảng đá,\Nhãy {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nhấn{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:32.46,0:00:32.88,Default,,0,0,0,,{\c&HFFFFFF&\b1}đánh vỡ tảng đá,\Nhãy nhấn {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Like,{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:32.88,0:00:33.30,Default,,0,0,0,,{\c&HFFFFFF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Đăng{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:33.30,0:00:33.51,Default,,0,0,0,,{\c&HFFFFFF&\b1}Đăng {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ký{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:33.51,0:00:33.72,Default,,0,0,0,,{\c&HFFFFFF&\b1}Đăng ký {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}và{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:33.72,0:00:34.15,Default,,0,0,0,,{\c&HFFFFFF&\b1}Đăng ký và {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}bình{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:34.15,0:00:34.57,Default,,0,0,0,,{\c&HFFFFFF&\b1}Đăng ký và bình\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}luận{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:34.57,0:00:34.78,Default,,0,0,0,,{\c&HFFFFFF&\b1}Đăng ký và bình\Nluận {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}số{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:34.78,0:00:34.88,Default,,0,0,0,,{\c&HFFFFFF&\b1}Đăng ký và bình\Nluận số {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}6{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:34.88,0:00:35.20,Default,,0,0,0,,{\c&HFFFFFF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nhé!{\r\c&HFFFFFF&}
+Dialogue: 0,0:00:35.20,0:00:35.52,Default,,0,0,0,,{\c&H3333FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Đáng{\r\c&H3333FF&}
+Dialogue: 0,0:00:35.52,0:00:35.84,Default,,0,0,0,,{\c&H3333FF&\b1}Đáng {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ghét!{\r\c&H3333FF&}
+Dialogue: 0,0:00:35.84,0:00:36.09,Default,,0,0,0,,{\c&H3333FF&\b1}Đáng ghét! {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Mày{\r\c&H3333FF&}
+Dialogue: 0,0:00:36.09,0:00:36.33,Default,,0,0,0,,{\c&H3333FF&\b1}Đáng ghét! Mày {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}dám{\r\c&H3333FF&}
+Dialogue: 0,0:00:36.33,0:00:36.49,Default,,0,0,0,,{\c&H3333FF&\b1}Đáng ghét! Mày dám\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đè{\r\c&H3333FF&}
+Dialogue: 0,0:00:36.49,0:00:36.73,Default,,0,0,0,,{\c&H3333FF&\b1}Đáng ghét! Mày dám\Nđè {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}ông{\r\c&H3333FF&}
+Dialogue: 0,0:00:36.73,0:00:36.97,Default,,0,0,0,,{\c&H3333FF&\b1}Đáng ghét! Mày dám\Nđè ông {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}sao?{\r\c&H3333FF&}
+Dialogue: 0,0:00:36.97,0:00:37.37,Default,,0,0,0,,{\c&H3333FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Chúng{\r\c&H3333FF&}
+Dialogue: 0,0:00:37.37,0:00:37.61,Default,,0,0,0,,{\c&H3333FF&\b1}Chúng {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mày{\r\c&H3333FF&}
+Dialogue: 0,0:00:37.61,0:00:37.86,Default,,0,0,0,,{\c&H3333FF&\b1}Chúng mày {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}tới{\r\c&H3333FF&}
+Dialogue: 0,0:00:37.86,0:00:38.10,Default,,0,0,0,,{\c&H3333FF&\b1}Chúng mày tới {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đây{\r\c&H3333FF&}
+Dialogue: 0,0:00:38.10,0:00:38.26,Default,,0,0,0,,{\c&H3333FF&\b1}Chúng mày tới đây\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đi{\r\c&H3333FF&}
+Dialogue: 0,0:00:38.26,0:00:38.50,Default,,0,0,0,,{\c&H3333FF&\b1}Chúng mày tới đây\Nđi {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}nào!{\r\c&H3333FF&}
+Dialogue: 0,0:00:38.50,0:00:38.68,Default,,0,0,0,,{\c&H3333FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Tao{\r\c&H3333FF&}
+Dialogue: 0,0:00:38.68,0:00:38.80,Default,,0,0,0,,{\c&H3333FF&\b1}Tao {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}sẽ{\r\c&H3333FF&}
+Dialogue: 0,0:00:38.80,0:00:38.98,Default,,0,0,0,,{\c&H3333FF&\b1}Tao sẽ {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}đập{\r\c&H3333FF&}
+Dialogue: 0,0:00:38.98,0:00:39.15,Default,,0,0,0,,{\c&H3333FF&\b1}Tao sẽ đập {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}hết{\r\c&H3333FF&}
+Dialogue: 0,0:00:39.15,0:00:39.45,Default,,0,0,0,,{\c&H3333FF&\b1}Tao sẽ đập hết\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}chúng{\r\c&H3333FF&}
+Dialogue: 0,0:00:39.45,0:00:39.63,Default,,0,0,0,,{\c&H3333FF&\b1}Tao sẽ đập hết\Nchúng {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mày!{\r\c&H3333FF&}
+Dialogue: 0,0:00:39.63,0:00:39.81,Default,,0,0,0,,{\c&H3333FF&\b1}Tao sẽ đập hết\Nchúng mày! {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Cút{\r\c&H3333FF&}
+Dialogue: 0,0:00:39.81,0:00:39.98,Default,,0,0,0,,{\c&H3333FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}hết{\r\c&H3333FF&}
+Dialogue: 0,0:00:39.98,0:00:40.16,Default,,0,0,0,,{\c&H3333FF&\b1}hết {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}cho{\r\c&H3333FF&}
+Dialogue: 0,0:00:40.16,0:00:40.34,Default,,0,0,0,,{\c&H3333FF&\b1}hết cho {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}tao!{\r\c&H3333FF&}
+Dialogue: 0,0:00:40.34,0:00:40.64,Default,,0,0,0,,{\c&H3333FF&\b1}hết cho tao! {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}Chúng{\r\c&H3333FF&}
+Dialogue: 0,0:00:40.64,0:00:40.82,Default,,0,0,0,,{\c&H3333FF&\b1}hết cho tao! Chúng\N{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}mày{\r\c&H3333FF&}
+Dialogue: 0,0:00:40.82,0:00:41.05,Default,,0,0,0,,{\c&H3333FF&\b1}hết cho tao! Chúng\Nmày {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}thấy{\r\c&H3333FF&}
+Dialogue: 0,0:00:41.05,0:00:41.23,Default,,0,0,0,,{\c&H3333FF&\b1}hết cho tao! Chúng\Nmày thấy {\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}sao{\r\c&H3333FF&}
+Dialogue: 0,0:00:41.23,0:00:41.35,Default,,0,0,0,,{\c&H3333FF&\b1}{\fscx118\fscy118\t(0,70,\fscx100\fscy100)\c&H00FFFF&}hả!{\r\c&H3333FF&}

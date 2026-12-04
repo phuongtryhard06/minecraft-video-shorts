@@ -1,0 +1,60 @@
+{
+  "videos": [
+    {
+      "id": "vid_1794659957235_ulrbs",
+      "title": "🌲 Sinh Tồn Trên Cây — Steve Hóa Creeper Nổ Tung Căn Cứ",
+      "prompt": "Steve, Alex và Maizen JJ cùng nhau xây dựng căn cứ sinh tồn trên cây. Đột nhiên rương đồ ăn và kim cương bị biến mất, còn chân cầu thang bị gài đầy bẫy cát lún. \nSteve nghi ngờ một trong ba người là do Creeper cải trang thành. Alex bỗng phát hiện Steve đằng sau có tiếng xì cầu chì 'sssss'.\nLời thoại:\n- Alex: \"Ai đã lấy trộm hết táo vàng và kim cương trong rương rồi?\"\n- Maizen JJ: \"Tôi vừa đi hái nấm về mà, chắc chắn có kẻ giả mạo trà trộn vào đây!\"\n- Steve: \"Làm sao có kẻ giả mạo được... ủa mà sao người tôi bỗng nhiên phồng to thế này?\"\n- Alex: \"Á á á, Steve biến thành Creeper rồi, mau nhảy xuống nước nhanh lên!\"",
+      "filename": "vid_1794659957235_ulrbs.mp4",
+      "video_url": "/output/generated_videos/vid_1794659957235_ulrbs.mp4",
+      "thumbnail_url": "/output/generated_videos/vid_1794659957235_ulrbs.jpg",
+      "duration": "44.0s",
+      "size_mb": "81.3 MB",
+      "created_at": "14/11/2026 20:44",
+      "timestamp": "2026-11-14T13:44:00.000Z",
+      "voice_set": "vi_dramatic_hackker",
+      "cta_lang": "vi"
+    },
+    {
+      "id": "vid_1794657892715_4yel4",
+      "title": "Steve, Alex và Maizen JJ cùng nhau xây dựng căn cứ sinh tồn trên cây. ...",
+      "prompt": "Steve, Alex và Maizen JJ cùng nhau xây dựng căn cứ sinh tồn trên cây. Đột nhiên rương đồ ăn và kim cương bị biến mất, còn chân cầu thang bị gài đầy bẫy cát lún. \nSteve nghi ngờ một trong ba người là do Creeper cải trang thành. Alex bỗng phát hiện Steve đằng sau có tiếng xì cầu chì 'sssss'.\nLời thoại:\n- Alex: \"Ai đã lấy trộm hết táo vàng và kim cương trong rương rồi?\"\n- Maizen JJ: \"Tôi vừa đi hái nấm về mà, chắc chắn có kẻ giả mạo trà trộn vào đây!\"\n- Steve: \"Làm sao có kẻ giả mạo được... ủa mà sao người tôi bỗng nhiên phồng to thế này?\"\n- Alex: \"Á á á, Steve biến thành Creeper rồi, mau nhảy xuống nước nhanh lên!\"",
+      "filename": "vid_1794657892715_4yel4.mp4",
+      "video_url": "/output/generated_videos/vid_1794657892715_4yel4.mp4",
+      "thumbnail_url": "/output/generated_videos/vid_1794657892715_4yel4.jpg",
+      "duration": "44.0s",
+      "size_mb": "129.6 MB",
+      "created_at": "14/11/2026 19:04",
+      "timestamp": "2026-11-14T12:04:53.061Z",
+      "voice_set": "vi_dramatic_hackker",
+      "cta_lang": "vi"
+    },
+    {
+      "id": "vid_1794657875143_rqmxn",
+      "title": "Steve, Alex và Maizen JJ cùng nhau xây dựng căn cứ sinh tồn trên cây. ...",
+      "prompt": "Steve, Alex và Maizen JJ cùng nhau xây dựng căn cứ sinh tồn trên cây. Đột nhiên rương đồ ăn và kim cương bị biến mất, còn chân cầu thang bị gài đầy bẫy cát lún. \nSteve nghi ngờ một trong ba người là do Creeper cải trang thành. Alex bỗng phát hiện Steve đằng sau có tiếng xì cầu chì 'sssss'.\nLời thoại:\n- Alex: \"Ai đã lấy trộm hết táo vàng và kim cương trong rương rồi?\"\n- Maizen JJ: \"Tôi vừa đi hái nấm về mà, chắc chắn có kẻ giả mạo trà trộn vào đây!\"\n- Steve: \"Làm sao có kẻ giả mạo được... ủa mà sao người tôi bỗng nhiên phồng to thế này?\"\n- Alex: \"Á á á, Steve biến thành Creeper rồi, mau nhảy xuống nước nhanh lên!\"",
+      "filename": "vid_1794657875143_rqmxn.mp4",
+      "video_url": "/output/generated_videos/vid_1794657875143_rqmxn.mp4",
+      "thumbnail_url": "/output/generated_videos/vid_1794657875143_rqmxn.jpg",
+      "duration": "44.0s",
+      "size_mb": "129.4 MB",
+      "created_at": "14/11/2026 19:04",
+      "timestamp": "2026-11-14T12:04:35.539Z",
+      "voice_set": "vi_dramatic_hackker",
+      "cta_lang": "vi"
+    },
+    {
+      "id": "vid_initial",
+      "title": "Thử Thách Đấm Bức Tường Đá — Steve, Technoblade, Maizen và Herobrine đ...",
+      "prompt": "Thử Thách Đấm Bức Tường Đá — Steve, Technoblade, Maizen và Herobrine đại chiến Cổng Địa Ngục",
+      "filename": "vid_initial.mp4",
+      "video_url": "/output/generated_videos/vid_initial.mp4",
+      "thumbnail_url": "/output/generated_videos/vid_initial.jpg",
+      "duration": "44.0s",
+      "size_mb": "129.6 MB",
+      "created_at": "14/11/2026 17:34",
+      "timestamp": "2026-11-14T10:34:51.202Z",
+      "voice_set": "vi_dramatic_hackker",
+      "cta_lang": "vi"
+    }
+  ]
+}

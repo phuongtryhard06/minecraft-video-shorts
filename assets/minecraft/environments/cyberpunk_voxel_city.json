@@ -1,0 +1,37 @@
+{
+  "id": "cyberpunk_voxel_city",
+  "name": "Neon Cyberpunk Voxel Metropolis",
+  "dimension": "custom_sci_fi",
+  "lighting": {
+    "sky_color": "#080014",
+    "fog_color": "#1C052E",
+    "ambient_light": 0.3,
+    "neon_magenta": "#FF007F",
+    "neon_cyan": "#00F0FF",
+    "wet_surface_reflectance": 0.85
+  },
+  "atmosphere": {
+    "weather": "neon_rain",
+    "cloud_height": 240,
+    "fog_start": 16,
+    "fog_end": 80
+  },
+  "palette_blocks": [
+    "obsidian.png",
+    "crying_obsidian.png",
+    "redstone_lamp_on.png",
+    "sea_lantern.png",
+    "water_still.png"
+  ],
+  "audio_stems": {
+    "ambient_bgm": "assets/minecraft/bgm/cyberpunk_drive.mp3",
+    "anvil_cue": "assets/minecraft/sfx/anvil_use.ogg",
+    "levelup_cue": "assets/minecraft/sfx/level_up.ogg",
+    "pickup_cue": "assets/minecraft/sfx/item_pickup.ogg"
+  },
+  "recommended_camera": {
+    "fov": 80,
+    "tilt_degrees": 15,
+    "cinematic_dof": true
+  }
+}

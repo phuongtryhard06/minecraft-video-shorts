@@ -1,0 +1,128 @@
+{
+  "audited_at": "2026-11-13T05:23:22Z",
+  "overall_status": "ALL_CORE_FREE_OPERATIONAL",
+  "core_services_ready": true,
+  "action_required_from_user": false,
+  "core_endpoints": [
+    {
+      "service": "Mojang Profile API",
+      "url": "https://api.mojang.com/users/profiles/minecraft/Steve",
+      "category": "skin_resolution",
+      "pricing_tier": "Free / Public",
+      "status": "OPERATIONAL",
+      "http_status_code": 200
+    },
+    {
+      "service": "Mojang Session Server",
+      "url": "https://sessionserver.mojang.com/session/minecraft/profile/8667ba71b85a4004af54457a9734eed7",
+      "category": "skin_texture_payload",
+      "pricing_tier": "Free / Public",
+      "status": "OPERATIONAL",
+      "http_status_code": 200
+    },
+    {
+      "service": "Mojang Version Manifest",
+      "url": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
+      "category": "asset_catalog",
+      "pricing_tier": "Free / Public",
+      "status": "OPERATIONAL",
+      "http_status_code": 200
+    },
+    {
+      "service": "Mojang Resource CDN",
+      "url": "https://resources.download.minecraft.net/b9/b9a550ba1e028c027557572aeb928b760864efe4",
+      "category": "native_sfx",
+      "pricing_tier": "Free / Public",
+      "status": "OPERATIONAL",
+      "http_status_code": 200
+    },
+    {
+      "service": "YouTube Public oEmbed",
+      "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=En4ZYnf5g6A&format=json",
+      "category": "benchmark_metadata",
+      "pricing_tier": "Free / Public",
+      "status": "OPERATIONAL",
+      "http_status_code": 200
+    },
+    {
+      "service": "Google Translate TTS HTTP",
+      "url": "https://translate.google.com/translate_tts?ie=UTF-8&q=Minecraft&tl=en&client=tw-ob",
+      "category": "audio_tts_fallback",
+      "pricing_tier": "Free / Public",
+      "status": "OPERATIONAL",
+      "http_status_code": 200
+    }
+  ],
+  "optional_premium_services": [
+    {
+      "service": "ElevenLabs Premium TTS",
+      "env_var": "ELEVENLABS_API_KEY",
+      "category": "premium_voiceover",
+      "purpose": "Studio-grade neural character voices (Adam, Brian, Antoni)",
+      "pricing_tier": "Freemium / Paid Tier (Subscription)",
+      "configured": false,
+      "status": "OPTIONAL_KEY_NOT_SET",
+      "fallback_available": true,
+      "fallback_mechanism": "Google Translate TTS + Windows SAPI (Microsoft David/Zira)"
+    },
+    {
+      "service": "Google Gemini Multimodal API",
+      "env_var": "GEMINI_API_KEY",
+      "category": "ai_script_and_vision",
+      "purpose": "Directing prompts & storyboard evaluation",
+      "pricing_tier": "Pay-as-you-go / Freemium API",
+      "configured": false,
+      "status": "OPTIONAL_KEY_NOT_SET",
+      "fallback_available": true,
+      "fallback_mechanism": "Local 5-Stage Heartbeat Engine & prompt contracts"
+    },
+    {
+      "service": "Freesound API",
+      "env_var": "FREESOUND_API_KEY",
+      "category": "custom_foley_sfx",
+      "purpose": "Secondary atmospheric foley sounds (wind, water, thunder)",
+      "pricing_tier": "Free with Developer API Key registration",
+      "configured": false,
+      "status": "OPTIONAL_KEY_NOT_SET",
+      "fallback_available": true,
+      "fallback_mechanism": "Native Mojang sound index (15 authentic Minecraft SFX)"
+    },
+    {
+      "service": "YouTube Data API v3",
+      "env_var": "YOUTUBE_API_KEY",
+      "category": "extended_youtube_analytics",
+      "purpose": "Automated batch search and viewer engagement analytics",
+      "pricing_tier": "Google Cloud Console Quota (Free tier / Key required)",
+      "configured": false,
+      "status": "OPTIONAL_KEY_NOT_SET",
+      "fallback_available": true,
+      "fallback_mechanism": "YouTube oEmbed API + Innertube player metadata"
+    }
+  ],
+  "user_notifications": [
+    {
+      "severity": "INFO",
+      "service": "ElevenLabs Premium TTS",
+      "message": "Optional API key 'ELEVENLABS_API_KEY' is not set in environment. System will automatically use free/local fallback: Google Translate TTS + Windows SAPI (Microsoft David/Zira).",
+      "action": "If you desire premium Studio-grade neural character voices (Adam, Brian, Antoni), set the environment variable: $env:ELEVENLABS_API_KEY = '<your_key>'"
+    },
+    {
+      "severity": "INFO",
+      "service": "Google Gemini Multimodal API",
+      "message": "Optional API key 'GEMINI_API_KEY' is not set in environment. System will automatically use free/local fallback: Local 5-Stage Heartbeat Engine & prompt contracts.",
+      "action": "If you desire premium Directing prompts & storyboard evaluation, set the environment variable: $env:GEMINI_API_KEY = '<your_key>'"
+    },
+    {
+      "severity": "INFO",
+      "service": "Freesound API",
+      "message": "Optional API key 'FREESOUND_API_KEY' is not set in environment. System will automatically use free/local fallback: Native Mojang sound index (15 authentic Minecraft SFX).",
+      "action": "If you desire premium Secondary atmospheric foley sounds (wind, water, thunder), set the environment variable: $env:FREESOUND_API_KEY = '<your_key>'"
+    },
+    {
+      "severity": "INFO",
+      "service": "YouTube Data API v3",
+      "message": "Optional API key 'YOUTUBE_API_KEY' is not set in environment. System will automatically use free/local fallback: YouTube oEmbed API + Innertube player metadata.",
+      "action": "If you desire premium Automated batch search and viewer engagement analytics, set the environment variable: $env:YOUTUBE_API_KEY = '<your_key>'"
+    }
+  ]
+}

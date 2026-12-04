@@ -1,0 +1,317 @@
+{
+  "generated_at": "2026-11-12T03:39:06Z",
+  "environment_profiles": [
+    "overworld_plains",
+    "village_square",
+    "nether_fortress",
+    "deep_dark_ancient_city",
+    "cyberpunk_voxel_city"
+  ],
+  "environment_cards": [
+    "assets/minecraft/environments/overworld_plains.json",
+    "assets/minecraft/environments/village_square.json",
+    "assets/minecraft/environments/nether_fortress.json",
+    "assets/minecraft/environments/deep_dark_ancient_city.json",
+    "assets/minecraft/environments/cyberpunk_voxel_city.json"
+  ],
+  "textures_extracted_count": 27,
+  "textures": {
+    "textures/celestial/sun.png": {
+      "source_jar_path": "assets/minecraft/textures/environment/celestial/sun.png",
+      "dest_path": "assets/minecraft/environments/textures/celestial/sun.png",
+      "size_bytes": 458,
+      "sha256": "c7188d5685ec66b0200d716e53161803c119f609d9b2a67f6a86b30bd96043eb",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/celestial/full_moon.png": {
+      "source_jar_path": "assets/minecraft/textures/environment/celestial/moon/full_moon.png",
+      "dest_path": "assets/minecraft/environments/textures/celestial/full_moon.png",
+      "size_bytes": 497,
+      "sha256": "46e8a21f0045ceeba2cea48e5457a2fe8130ec9cdecb729a64a74a8acf771d61",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/celestial/clouds.png": {
+      "source_jar_path": "assets/minecraft/textures/environment/clouds.png",
+      "dest_path": "assets/minecraft/environments/textures/celestial/clouds.png",
+      "size_bytes": 3976,
+      "sha256": "b325500d7272b79136aa3626ad181ff204db14ef2c712a7b29cd18187105db71",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/grass_block_top.png": {
+      "source_jar_path": "assets/minecraft/textures/block/grass_block_top.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/grass_block_top.png",
+      "size_bytes": 298,
+      "sha256": "52f44b64ce884a13dfe35e4b4da2e35898b790dd4d7a5ea536f1b0c0d56d29b4",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/grass_block_side.png": {
+      "source_jar_path": "assets/minecraft/textures/block/grass_block_side.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/grass_block_side.png",
+      "size_bytes": 329,
+      "sha256": "76a677640eb91d6a9aed844bc66e329b1894f89e241a0071333b6678c0854580",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/dirt.png": {
+      "source_jar_path": "assets/minecraft/textures/block/dirt.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/dirt.png",
+      "size_bytes": 197,
+      "sha256": "67197d5371efc3ca1638217c38349665dbd5a977b47bfb20075c858dff87d510",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/stone.png": {
+      "source_jar_path": "assets/minecraft/textures/block/stone.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/stone.png",
+      "size_bytes": 151,
+      "sha256": "b5e10adc72442bfb257ce7ba0b9bbe36475a0c8cdfec89b80dc9517203ff3e9f",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/cobblestone.png": {
+      "source_jar_path": "assets/minecraft/textures/block/cobblestone.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/cobblestone.png",
+      "size_bytes": 200,
+      "sha256": "bcda95fdf5afa91747657aa198fc0b69ebf44141de30a718075f74045e9a5def",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/oak_planks.png": {
+      "source_jar_path": "assets/minecraft/textures/block/oak_planks.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/oak_planks.png",
+      "size_bytes": 195,
+      "sha256": "65665943ef9c8bcf63fc67d2083ed0c50243f724106d0e4bb1abea5d921b16d3",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/oak_log.png": {
+      "source_jar_path": "assets/minecraft/textures/block/oak_log.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/oak_log.png",
+      "size_bytes": 191,
+      "sha256": "61735859c9c9ea82601191a77c6f256d93619cbaf7cad998a3ed5762877a34e6",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/oak_leaves.png": {
+      "source_jar_path": "assets/minecraft/textures/block/oak_leaves.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/oak_leaves.png",
+      "size_bytes": 202,
+      "sha256": "69c9c7048695e014aee6b8a2c4cb080607bd7a2a5291c06218b8134cbfcdc04f",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/sand.png": {
+      "source_jar_path": "assets/minecraft/textures/block/sand.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/sand.png",
+      "size_bytes": 188,
+      "sha256": "3be385d7e4402f24327dacbf7557d622e7d0cef4650e582457d144d90476f106",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/water_still.png": {
+      "source_jar_path": "assets/minecraft/textures/block/water_still.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/water_still.png",
+      "size_bytes": 1481,
+      "sha256": "683df6ad9c23a50b7ce9323a5fe231aa79f94a63c6d750f3cf87a1fd44422551",
+      "dimensions": [
+        16,
+        512
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/lava_still.png": {
+      "source_jar_path": "assets/minecraft/textures/block/lava_still.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/lava_still.png",
+      "size_bytes": 4573,
+      "sha256": "9d28ac5d4ac1a9965552e5c8b5e1229a38a5f7216c0250b35d2400dee1f1b8be",
+      "dimensions": [
+        16,
+        320
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/tnt_side.png": {
+      "source_jar_path": "assets/minecraft/textures/block/tnt_side.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/tnt_side.png",
+      "size_bytes": 175,
+      "sha256": "e895862292492528e8e55d675acb886245485639fd16a4c075f6e64c06404541",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/tnt_top.png": {
+      "source_jar_path": "assets/minecraft/textures/block/tnt_top.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/tnt_top.png",
+      "size_bytes": 189,
+      "sha256": "e5779ad2c41d1b72cc7f8baea7b5c65f920f97a83b808ee3c643f8c45f31ca41",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/netherrack.png": {
+      "source_jar_path": "assets/minecraft/textures/block/netherrack.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/netherrack.png",
+      "size_bytes": 213,
+      "sha256": "3c0208b749c5393b9bad9d57ed3d830326a02b8cbd8444e96d4d0d277f85625f",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/nether_bricks.png": {
+      "source_jar_path": "assets/minecraft/textures/block/nether_bricks.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/nether_bricks.png",
+      "size_bytes": 190,
+      "sha256": "2eba1f96e7fcaa5d9ea8ae2dd8c196494039fa41e9ed4c89909c90d942297318",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/glowstone.png": {
+      "source_jar_path": "assets/minecraft/textures/block/glowstone.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/glowstone.png",
+      "size_bytes": 225,
+      "sha256": "1715e4d1e3209d5931f468b96fd67ca280e4ba27ce993aec6f66c57bf8bf369b",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/soul_sand.png": {
+      "source_jar_path": "assets/minecraft/textures/block/soul_sand.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/soul_sand.png",
+      "size_bytes": 206,
+      "sha256": "0b064ae1753254dd4d2f09c793ae368838779c689406dd22156222448d6f698a",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/obsidian.png": {
+      "source_jar_path": "assets/minecraft/textures/block/obsidian.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/obsidian.png",
+      "size_bytes": 189,
+      "sha256": "d9c7dc812d8e8b995e22caff2b10c1fc663b5e127a94c20a7476cfd88af2cd82",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/crying_obsidian.png": {
+      "source_jar_path": "assets/minecraft/textures/block/crying_obsidian.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/crying_obsidian.png",
+      "size_bytes": 227,
+      "sha256": "11946c37514ae6b6d9c7a8a49220ff8fbd3a378caa9a23f627a3c7aa67c3c98c",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/sculk.png": {
+      "source_jar_path": "assets/minecraft/textures/block/sculk.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/sculk.png",
+      "size_bytes": 262,
+      "sha256": "cab823d096effc1185d982c4bf1f4e994cc17c22a9df00d5af8adeabc1bc5fcc",
+      "dimensions": [
+        16,
+        64
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/sculk_sensor_top.png": {
+      "source_jar_path": "assets/minecraft/textures/block/sculk_sensor_top.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/sculk_sensor_top.png",
+      "size_bytes": 160,
+      "sha256": "9bcf408a474ff8013f9163c07c247ff9a11ca9292fe4d315a66131267e98eadc",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/deepslate.png": {
+      "source_jar_path": "assets/minecraft/textures/block/deepslate.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/deepslate.png",
+      "size_bytes": 181,
+      "sha256": "dc72c722bec23c929817fab7cc56e08e5e828ae3607fbfb7e7730e68b67d4cfc",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/redstone_lamp_on.png": {
+      "source_jar_path": "assets/minecraft/textures/block/redstone_lamp_on.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/redstone_lamp_on.png",
+      "size_bytes": 188,
+      "sha256": "7a1179a50639369b828de16d24c37102be44d81d73205a0950e4549f2c53c899",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "EXTRACTED"
+    },
+    "textures/blocks/sea_lantern.png": {
+      "source_jar_path": "assets/minecraft/textures/block/sea_lantern.png",
+      "dest_path": "assets/minecraft/environments/textures/blocks/sea_lantern.png",
+      "size_bytes": 2604,
+      "sha256": "4211d9c9d541f7b83357643882d0d90d74114c4e5a4f9daf088fc62fec3ace6c",
+      "dimensions": [
+        16,
+        80
+      ],
+      "status": "EXTRACTED"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "video_id": "haYCZGLx140",
+  "title": "Paw Patrol In Minecraft : Don't Miss The Herobrine Twist! #pawpatrol #minecraft #shorts",
+  "channel": "King Animation Team",
+  "style_category": "Style M1 (Epic Narrative / 3D Cinematic)",
+  "duration_seconds": 45,
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "has_transcript": false,
+  "retention_mechanisms": {
+    "hook_0_3s": "High-stakes chase sequence with Herobrine glowing eyes reveal",
+    "pacing": "2.2s cuts building towards dramatic crescendo",
+    "subtitles": "Center-aligned cinematic white typography",
+    "audio": "Orchestral suspense soundtrack + monster roars"
+  },
+  "character_rigs": [
+    "Herobrine",
+    "Custom voxel quadrupeds",
+    "Steve"
+  ],
+  "environment": "Dark stormy Overworld forest with volumetric lightning",
+  "key_sfx_cues": [
+    "assets/minecraft/sfx/zombie_groan.ogg",
+    "assets/minecraft/sfx/tnt_explode.ogg"
+  ]
+}
